@@ -1,6 +1,73 @@
 {
- "generated": "2026-11-28T11:05:00+00:00",
+ "generated": "2026-11-29T11:05:00+00:00",
  "articles": [
+  {
+   "id": "2026-11-29-mittag",
+   "file": "2026-11-29-mittag.md",
+   "title": "Opec+ will Förderquoten einfrieren, Netanjahu bietet Eisenkot Rotation an, Huthi treffen saudische Raffinerie",
+   "summary": "Die Opec+ hat sich laut Delegierten grundsätzlich darauf geeinigt, ihre Förderquoten im ersten Quartal 2027 nicht zu ändern; die formelle Bestätigung folgt am Sonntag. In Israel stocken die Gespräche über eine Einheitsregierung, Netanjahu soll Eisenkot eine Rotation angeboten haben. Ein Huthi-Angriff legte die Aramco-Raffinerie in Dschasan lahm, die USA setzten im Golf von Oman einen Frachter außer Gefecht. Bitcoin beendet den November mit einem Minus von rund 23 Prozent.",
+   "date": "2026-11-29",
+   "edition": "mittag",
+   "time": "12:05",
+   "labels": [
+    "Energie",
+    "Wirtschaft",
+    "Märkte",
+    "Israel",
+    "Naher Osten",
+    "Iran",
+    "USA",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Opec+ to keep oil production quotas unchanged in early 2027, say delegates",
+     "publisher": "Bloomberg / Business Standard",
+     "url": "https://www.business-standard.com/world-news/opec-to-keep-oil-production-quotas-unchanged-in-early-2027-say-delegates-126112900386_1.html",
+     "type": "news",
+     "date": "2026-11-29"
+    },
+    {
+     "id": 2,
+     "title": "Israel unity government talks stall: What happens now?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now",
+     "type": "analysis",
+     "date": "2026-11-28"
+    },
+    {
+     "id": 3,
+     "title": "Iran Update, November 27, 2026",
+     "publisher": "Critical Threats / ISW",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-november-27-2026",
+     "type": "analysis",
+     "date": "2026-11-27"
+    },
+    {
+     "id": 4,
+     "title": "Iran News in Brief – November 29, 2026",
+     "publisher": "NCRI (iranische Oppositionsgruppe)",
+     "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-november-29-2026/",
+     "type": "news",
+     "date": "2026-11-29"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin's Brutal November: Down 23% as Fear Hits Rock Bottom — Is $59,000 the Floor?",
+     "publisher": "QUE.com",
+     "url": "https://que.com/bitcoins-brutal-november-down-23-as-fear-hits-rock-bottom-is-59000-the-floor/",
+     "type": "news",
+     "date": "2026-11-29"
+    }
+   ],
+   "words": 1080,
+   "reading_minutes": 5,
+   "previous_id": "2026-11-28-mittag"
+  },
   {
    "id": "2026-11-28-mittag",
    "file": "2026-11-28-mittag.md",
