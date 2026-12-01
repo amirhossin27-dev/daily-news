@@ -1,6 +1,84 @@
 {
- "generated": "2026-11-30T11:05:00+00:00",
+ "generated": "2026-12-01T10:50:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-01-mittag",
+   "file": "2026-12-01-mittag.md",
+   "title": "Anthropic-Aktie springt, deutsche Inflation steigt auf 2,8 Prozent, Trump telefoniert mit Eisenkot",
+   "summary": "Wall Street legte zum Wochenstart zu, getragen von Technologiewerten; die Anthropic-Aktie stieg um fast 16 Prozent. In Deutschland zog die Inflation im November überraschend auf 2,8 Prozent an. Asiens Börsen zeigen sich gemischt, Südkorea meldet Rekordexporte. In Israel spricht Trump erstmals mit dem designierten Regierungschef Eisenkot, während über einen möglichen Angriff auf Iran gestritten wird. Bitcoin erholt sich nach dem schwächsten Monat seit 2022 auf rund 60.500 Dollar.",
+   "date": "2026-12-01",
+   "edition": "mittag",
+   "time": "11:50",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "Wirtschaft",
+    "USA",
+    "KI",
+    "Tech",
+    "Energie",
+    "Israel",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares trade mixed after technology stocks led gains on Wall Street",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/01/asian-shares-trade-mixed-after-technology-stocks-led-gains-on-wall-street/",
+     "type": "news",
+     "date": "2026-12-01"
+    },
+    {
+     "id": 2,
+     "title": "German November CPI inflation prints at 2.8%, exceeding 2.7%",
+     "publisher": "FinScans",
+     "url": "https://finscans.com/news/2026/11/30/german-november-cpi-inflation-prints-at-28-exceeding-27",
+     "type": "data",
+     "date": "2026-11-30"
+    },
+    {
+     "id": 3,
+     "title": "Trump speaks with Israeli opposition leader Gadi Eisenkot and other Mideast news",
+     "publisher": "AP / KSAT",
+     "url": "https://www.ksat.com/news/world/2026/12/01/trump-speaks-with-israeli-opposition-leader-gadi-eisenkot-and-other-mideast-news/",
+     "type": "news",
+     "date": "2026-12-01"
+    },
+    {
+     "id": 4,
+     "title": "Iran liveblog",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202611214578",
+     "type": "news",
+     "date": "2026-11-30"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Reclaims $60K as Bulls Eye $67K, Is the Bottom In?",
+     "publisher": "The Coin Republic",
+     "url": "https://www.thecoinrepublic.com/2026/12/01/bitcoin-price-reclaims-60k-as-bulls-eye-67k-is-the-bottom-in/",
+     "type": "news",
+     "date": "2026-12-01"
+    },
+    {
+     "id": 6,
+     "title": "Bitcoin market update",
+     "publisher": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/65813",
+     "type": "news",
+     "date": "2026-12-01"
+    }
+   ],
+   "words": 1225,
+   "reading_minutes": 6,
+   "previous_id": "2026-11-30-mittag"
+  },
   {
    "id": "2026-11-30-mittag",
    "file": "2026-11-30-mittag.md",

@@ -1,6 +1,29 @@
 {
- "generated": "2026-11-30T11:05:00+00:00",
+ "generated": "2026-12-01T10:50:00+00:00",
  "items": [
+  {
+   "id": "2026-12-01-mittag-1",
+   "article_id": "2026-12-01-mittag",
+   "title": "Anthropic-Aktie springt, deutsche Inflation steigt auf 2,8 Prozent, Trump telefoniert mit Eisenkot",
+   "date": "2026-12-01",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "Wirtschaft",
+    "USA",
+    "KI",
+    "Tech",
+    "Energie",
+    "Israel",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "text": "Wenn die kurzfristige Rendite (zwei Jahre) unter der langfristigen (zehn Jahre) liegt, spricht man von einer normalen Zinskurve. Anleger verlangen dann für längere Laufzeiten einen Aufschlag, etwa weil sie mit anhaltender Inflation rechnen. Die Kurve zeigt also, was der Markt über künftige Zinsen und Preise denkt."
+  },
   {
    "id": "2026-11-30-mittag-1",
    "article_id": "2026-11-30-mittag",
