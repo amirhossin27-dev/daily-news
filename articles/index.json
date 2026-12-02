@@ -1,6 +1,76 @@
 {
- "generated": "2026-12-01T10:50:00+00:00",
+ "generated": "2026-12-02T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-02-mittag",
+   "file": "2026-12-02-mittag.md",
+   "title": "Warren Buffett ist tot, Euro-Inflation sinkt auf 3,7 Prozent, Ölpreis springt nach neuen Angriffen in Hormus",
+   "summary": "Warren Buffett ist im Alter von 96 Jahren gestorben. Die Inflation im Euroraum fiel im November auf 3,7 Prozent, dennoch rechnen Märkte fest mit einer EZB-Zinserhöhung im Dezember. Die Wall Street schloss den dritten Tag in Folge im Plus, getragen von KI-Werten und starken Konjunkturdaten. Neue Angriffe auf Schiffe in der Straße von Hormus trieben den Ölpreis. Bitcoin pendelt um 60.000 Dollar.",
+   "date": "2026-12-02",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Wirtschaft",
+    "Zinsen",
+    "Europa",
+    "Deutschland",
+    "USA",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian stocks are mixed after a tech-led rebound on Wall Street",
+     "publisher": "AP / Click2Houston",
+     "url": "https://www.click2houston.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/",
+     "type": "news",
+     "date": "2026-12-02"
+    },
+    {
+     "id": 2,
+     "title": "U.S. stocks close higher as AI rally extends into December",
+     "publisher": "Xinhua",
+     "url": "https://english.news.cn/northamerica/20261202/81d665813b55466b9882d4a16e41c875/c.html",
+     "type": "news",
+     "date": "2026-12-02"
+    },
+    {
+     "id": 3,
+     "title": "Eurozone Inflation Slows to 3.7% in November as Energy Eases From 21% to 18.1%",
+     "publisher": "Trading and Investment News",
+     "url": "https://www.tradingandinvestmentnews.co.uk/eurozone-inflation-3-7-november/",
+     "type": "news",
+     "date": "2026-12-01"
+    },
+    {
+     "id": 4,
+     "title": "Liveblog December 02, 2026",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-02-2026/",
+     "type": "news",
+     "date": "2026-12-02"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Today, December 2, 2026: BTC Trades at $60,147",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-2-2026-btc-trades-at-60147-check-latest-bitcoin-price-in-india-in-inr-market-trends-price-snapshot-updates-330646/",
+     "type": "news",
+     "date": "2026-12-02"
+    }
+   ],
+   "words": 1207,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-01-mittag"
+  },
   {
    "id": "2026-12-01-mittag",
    "file": "2026-12-01-mittag.md",
