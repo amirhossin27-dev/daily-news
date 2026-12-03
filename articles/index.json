@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-02T10:55:00+00:00",
+ "generated": "2026-12-03T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-03-mittag",
+   "file": "2026-12-03-mittag.md",
+   "title": "Trump will keinen Iran-Deal mehr, Nvidia-Untersuchung weitet sich aus, Bitcoin fällt nach Quanten-Warnung",
+   "summary": "Präsident Trump sagt, die USA bräuchten kein Abkommen mit Iran mehr; Teheran droht, bei Angriffen auf seine Raffinerien die Ölterminals der Region zu zerstören. In Riad verletzten Trümmer einer abgefangenen Huthi-Rakete vier Menschen. Die Untersuchung des US-Kongresses gegen Nvidia weitet sich aus, die Aktie fiel. In Israel nähert sich Eisenkot einer Regierung, die Frist läuft am Sonntag ab. Bitcoin rutschte nach einer Warnung der NSA zu Quantenrisiken auf rund 56.400 Dollar.",
+   "date": "2026-12-03",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "USA",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/03/asian-stocks-are-mixed-as-the-nvidia-inquiry-widens-in-the-us/",
+     "type": "news",
+     "date": "2026-12-03"
+    },
+    {
+     "id": 2,
+     "title": "Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
+     "publisher": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+     "type": "news",
+     "date": "2026-12-02"
+    },
+    {
+     "id": 3,
+     "title": "Eisenkot says he's close to forming an Israeli government. There are still obstacles",
+     "publisher": "AP / PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/eisenkot-says-hes-close-to-forming-an-israeli-government-there-are-still-obstacles",
+     "type": "news",
+     "date": "2026-12-02"
+    },
+    {
+     "id": 4,
+     "title": "Middle East conflict: US-Iran tensions rise as intercepted Houthi missile debris injures four in Riyadh",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/saudi/middle-east-conflict-us-iran-tensions-rise-as-intercepted-houthi-missile-debris-injures-four-in-riyadh-1.500769566",
+     "type": "news",
+     "date": "2026-12-03"
+    },
+    {
+     "id": 5,
+     "title": "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears",
+     "publisher": "crypto.news",
+     "url": "https://crypto.news/crypto-market-crash-bitcoin-ai-quantum-security-fears/",
+     "type": "news",
+     "date": "2026-12-03"
+    }
+   ],
+   "words": 1222,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-02-mittag"
+  },
   {
    "id": "2026-12-02-mittag",
    "file": "2026-12-02-mittag.md",

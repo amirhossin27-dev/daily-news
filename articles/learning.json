@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-02T10:55:00+00:00",
+ "generated": "2026-12-03T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-03-mittag-1",
+   "article_id": "2026-12-03-mittag",
+   "title": "Trump will keinen Iran-Deal mehr, Nvidia-Untersuchung weitet sich aus, Bitcoin fällt nach Quanten-Warnung",
+   "date": "2026-12-03",
+   "labels": [
+    "Märkte",
+    "USA",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "text": "Eine Seeblockade ist der Versuch, Schiffe am Ein- oder Auslaufen aus den Häfen eines Landes zu hindern. Die USA wollen so Irans Ölexporte und Einnahmen abschneiden. Iran antwortet umgekehrt mit der Sperrung der Straße von Hormus, durch die ein großer Teil des weltweit gehandelten Öls fährt. Beide Seiten setzen also auf wirtschaftlichen Druck."
+  },
   {
    "id": "2026-12-02-mittag-1",
    "article_id": "2026-12-02-mittag",
