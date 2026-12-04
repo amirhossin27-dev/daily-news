@@ -1,6 +1,65 @@
 {
- "generated": "2026-12-03T10:55:00+00:00",
+ "generated": "2026-12-04T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-04-mittag",
+   "file": "2026-12-04-mittag.md",
+   "title": "Bitcoin stürzt auf Zwei-Jahres-Tief, Asiens Börsen brechen ein, Iran meldet drei weitere Minentreffer",
+   "summary": "Bitcoin fiel zeitweise auf rund 50.800 Dollar, den tiefsten Stand seit zwei Jahren; Auslöser waren Sorgen um quantensichere Verschlüsselung. Der koreanische Kospi verlor am Freitag 5 Prozent. Cybersicherheits- und Quantenwerte stiegen dagegen kräftig, ebenso die Anthropic-Aktie. Nvidia-Chef Huang räumte im Senat ein, dass Systeme mit Nvidia-Chips in China sein könnten. Irans Revolutionsgarden melden drei weitere Tanker, die in Hormus auf Minen gelaufen seien. Heute folgt der US-Arbeitsmarktbericht.",
+   "date": "2026-12-04",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low",
+     "publisher": "AP / News4JAX",
+     "url": "https://www.news4jax.com/business/2026/12/04/asian-shares-fall-after-us-stocks-zigzag-while-bitcoin-tumbles-past-a-2-year-low/",
+     "type": "news",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 2,
+     "title": "Crypto Daily Market Report – December 4, 2026",
+     "publisher": "KuCoin News",
+     "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-4-2026",
+     "type": "data",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 3,
+     "title": "Iran urges UN to end US naval blockade, CENTCOM says 163 ships turned back",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612032147",
+     "type": "news",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 4,
+     "title": "Updates: Nvidia CEO Jensen Huang at Senate hearing on China chips",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties",
+     "type": "news",
+     "date": "2026-12-03"
+    }
+   ],
+   "words": 1245,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-03-mittag"
+  },
   {
    "id": "2026-12-03-mittag",
    "file": "2026-12-03-mittag.md",

@@ -1,6 +1,6 @@
 /* Daily Brief offline shell. The build stamps this file when shell assets change. */
-// build-version: 5bdb2d4d38a0d979
-const BUILD_VERSION = '5bdb2d4d38a0d979';
+// build-version: 75c931fb107f6e8a
+const BUILD_VERSION = '75c931fb107f6e8a';
 const PREFIX = 'daily-brief-shell-';
 const ARTICLES = 'daily-brief-articles-v1';
 const META = 'daily-brief-cache-meta-v1';

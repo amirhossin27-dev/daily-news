@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-03T10:55:00+00:00",
+ "generated": "2026-12-04T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-04-mittag-1",
+   "article_id": "2026-12-04-mittag",
+   "title": "Bitcoin stürzt auf Zwei-Jahres-Tief, Asiens Börsen brechen ein, Iran meldet drei weitere Minentreffer",
+   "date": "2026-12-04",
+   "labels": [
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "text": "Bitcoin schützt Guthaben mit digitalen Signaturen: Wer den privaten Schlüssel kennt, kann Coins ausgeben. Aus dem öffentlichen Schlüssel lässt sich der private heute praktisch nicht berechnen. Ein ausreichend starker Quantencomputer könnte das eines Tages ändern. Deshalb arbeiten Entwickler an neuen, „quantensicheren“ Signaturverfahren, auf die Nutzer ihre Coins umziehen könnten."
+  },
   {
    "id": "2026-12-03-mittag-1",
    "article_id": "2026-12-03-mittag",
