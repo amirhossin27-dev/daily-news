@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-04T10:55:00+00:00",
+ "generated": "2026-12-05T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-05-mittag",
+   "file": "2026-12-05-mittag.md",
+   "title": "US-Jobs schrumpfen überraschend, KI-Ausverkauf drückt Nasdaq, Bitcoin fällt unter 45.000 Dollar",
+   "summary": "Die US-Wirtschaft hat im November überraschend 6.000 Stellen abgebaut, die Arbeitslosenquote sank dennoch auf 4 Prozent. Der Nasdaq verlor 2,4 Prozent, Nvidia fast 8 Prozent, nachdem ein Bericht über stagnierende OpenAI-Umsätze die KI-Sorgen verschärfte. Bitcoin fiel bis Samstagmorgen auf rund 44.700 Dollar. In Israel läuft Eisenkots Frist zur Regierungsbildung am Sonntag ab, Netanjahu bot in letzter Minute Zugeständnisse an. Das US-Militär zerstörte erneut eine iranische Minen-Drohne in Hormus.",
+   "date": "2026-12-05",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
+     "type": "news",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 2,
+     "title": "Jobs Report Today Shows the U.S. Lost 6,000 Jobs in November",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
+     "type": "news",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 3,
+     "title": "Middle East conflict: US says it destroyed Iranian mine-laying drone in Strait of Hormuz",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/middle-east-conflict-us-says-it-destroyed-iranian-mine-laying-drone-in-strait-of-hormuz-1.500770828",
+     "type": "news",
+     "date": "2026-12-04"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin Breaks Below $50,000 as Quantum AI Fears Spark $4B Capitulation",
+     "publisher": "BitPredict",
+     "url": "https://www.bitpredict.io/crypto-news/2026-12-05",
+     "type": "news",
+     "date": "2026-12-05"
+    }
+   ],
+   "words": 1154,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-04-mittag"
+  },
   {
    "id": "2026-12-04-mittag",
    "file": "2026-12-04-mittag.md",

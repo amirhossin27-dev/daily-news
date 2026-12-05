@@ -1,6 +1,28 @@
 {
- "generated": "2026-12-04T10:55:00+00:00",
+ "generated": "2026-12-05T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-05-mittag-1",
+   "article_id": "2026-12-05-mittag",
+   "title": "US-Jobs schrumpfen überraschend, KI-Ausverkauf drückt Nasdaq, Bitcoin fällt unter 45.000 Dollar",
+   "date": "2026-12-05",
+   "labels": [
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "text": "Der US-Arbeitsmarktbericht stützt sich auf zwei Umfragen: eine bei Unternehmen (daraus die Zahl neuer Stellen) und eine bei Haushalten (daraus die Arbeitslosenquote). Weil die Stichproben verschieden sind, können beide Zahlen in verschiedene Richtungen zeigen, wie diesmal: weniger Stellen, aber auch weniger Arbeitslose."
+  },
   {
    "id": "2026-12-04-mittag-1",
    "article_id": "2026-12-04-mittag",
