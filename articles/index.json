@@ -1,6 +1,70 @@
 {
- "generated": "2026-12-05T10:55:00+00:00",
+ "generated": "2026-12-06T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-06-mittag",
+   "file": "2026-12-06-mittag.md",
+   "title": "Eisenkots Frist läuft heute ab, Trump verteidigt Iran-Krieg, Bitcoin rutscht auf 44.000 Dollar",
+   "summary": "In Israel muss Gadi Eisenkot heute Abend eine Regierung vorstellen oder um 14 Tage Verlängerung bitten. Trump nannte den Iran-Krieg beim Reagan-Forum „überwältigend erfolgreich“ und warb für einen Verteidigungsetat von 1,5 Billionen Dollar. Sechs Außenminister aus der Region riefen in Doha zu mehr Diplomatie auf. In Beirut kam es bei Protesten der Hisbollah zu Verletzten. Bitcoin hält sich nach dem Absturz knapp über 44.000 Dollar.",
+   "date": "2026-12-06",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+     "publisher": "Reuters / Business Recorder",
+     "url": "https://www.brecorder.com/news/40452297/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+     "type": "news",
+     "date": "2026-12-06"
+    },
+    {
+     "id": 2,
+     "title": "Trump uses Reagan forum speech to defend foreign policy record",
+     "publisher": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/",
+     "type": "news",
+     "date": "2026-12-05"
+    },
+    {
+     "id": 3,
+     "title": "Pezeshkian labels January protests a plot to topple system as IRGC widens threats",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612052272",
+     "type": "news",
+     "date": "2026-12-06"
+    },
+    {
+     "id": 4,
+     "title": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+     "type": "news",
+     "date": "2026-12-06"
+    },
+    {
+     "id": 5,
+     "title": "Daily Market Update for Dec 06, 2026",
+     "publisher": "CoinCodex",
+     "url": "https://coincodex.com/article/96530/daily-market-update-for-december-06-2026/",
+     "type": "data",
+     "date": "2026-12-06"
+    }
+   ],
+   "words": 1007,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-05-mittag"
+  },
   {
    "id": "2026-12-05-mittag",
    "file": "2026-12-05-mittag.md",
