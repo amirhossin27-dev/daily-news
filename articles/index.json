@@ -1,6 +1,81 @@
 {
- "generated": "2026-12-06T10:55:00+00:00",
+ "generated": "2026-12-07T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-07-mittag",
+   "file": "2026-12-07-mittag.md",
+   "title": "Eisenkot verkündet Notregierung, Nvidia verpasst Berichtsfrist, Iran bietet Öffnung von Hormus gegen Forderungen",
+   "summary": "Kurz vor Ablauf seiner Frist hat Gadi Eisenkot eine Notregierung angekündigt, gestützt auf 46 Abgeordnete; die Knesset muss nun abstimmen. Nvidia hat wegen Schwächen in der internen Kontrolle die Frist für einen Quartalsbericht verpasst, Asiens Börsen starten vorsichtig. Irans Außenminister sagt, Hormus werde schnell geöffnet, wenn die USA Teherans Forderungen erfüllen; zugleich melden Iran neue Minentreffer und die USA einen außer Gefecht gesetzten Tanker. Bitcoin erholt sich auf rund 47.500 Dollar.",
+   "date": "2026-12-07",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Israeli opposition leader Eisenkot forms a government. What's next?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next",
+     "type": "analysis",
+     "date": "2026-12-07"
+    },
+    {
+     "id": 2,
+     "title": "Asian shares trade mixed as caution sets in over AI-related shares",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/07/asian-shares-trade-mixed-as-caution-sets-in-over-ai-related-shares/",
+     "type": "news",
+     "date": "2026-12-07"
+    },
+    {
+     "id": 3,
+     "title": "Iran FM Araghchi says Tehran ready to reopen Strait of Hormuz if US implements demands",
+     "publisher": "ANI / The Tribune",
+     "url": "https://www.tribuneindia.com/news/abbas-araghchi/iran-fm-araghchi-says-tehran-ready-to-reopen-strait-of-hormuz-if-us-implements-demands",
+     "type": "news",
+     "date": "2026-12-07"
+    },
+    {
+     "id": 4,
+     "title": "Iran says two tankers on fire after hitting mines in Hormuz",
+     "publisher": "AFP / GMA News",
+     "url": "https://www.gmanetwork.com/news/topstories/world/1011856/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz/story/",
+     "type": "news",
+     "date": "2026-12-06"
+    },
+    {
+     "id": 5,
+     "title": "Iranian army says it downed US drone near Strait of Hormuz",
+     "publisher": "Anadolu / The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz",
+     "type": "news",
+     "date": "2026-12-07"
+    },
+    {
+     "id": 6,
+     "title": "Bitcoin Price Today, December 7, 2026: BTC Trades at $47,544",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-7-2026-btc-trades-at-47544-check-latest-bitcoin-price-in-india-market-trends-price-snapshot-updates-332494/",
+     "type": "news",
+     "date": "2026-12-07"
+    }
+   ],
+   "words": 1060,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-06-mittag"
+  },
   {
    "id": "2026-12-06-mittag",
    "file": "2026-12-06-mittag.md",

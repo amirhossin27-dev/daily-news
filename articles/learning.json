@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-06T10:55:00+00:00",
+ "generated": "2026-12-07T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-07-mittag-1",
+   "article_id": "2026-12-07-mittag",
+   "title": "Eisenkot verkündet Notregierung, Nvidia verpasst Berichtsfrist, Iran bietet Öffnung von Hormus gegen Forderungen",
+   "date": "2026-12-07",
+   "labels": [
+    "Israel",
+    "Märkte",
+    "USA",
+    "Zinsen",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "In Israel endet eine Regierungsbildung nicht mit der Ankündigung, sondern mit einer Vertrauensabstimmung in der Knesset. Erst wenn dort mehr Abgeordnete zustimmen als ablehnen, ist die neue Regierung im Amt. Bis dahin führt die alte Regierung die Geschäfte weiter, in diesem Fall also Netanjahu."
+  },
   {
    "id": "2026-12-06-mittag-1",
    "article_id": "2026-12-06-mittag",
