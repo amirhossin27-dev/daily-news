@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-07T10:55:00+00:00",
+ "generated": "2026-12-08T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-08-mittag",
+   "file": "2026-12-08-mittag.md",
+   "title": "Fed beginnt Zinssitzung, Tesla beendet Fusionsgespräche mit SpaceX, Anthropic und OpenAI äußern sich zu Verschlüsselung",
+   "summary": "Die US-Notenbank beginnt heute ihre letzte Sitzung des Jahres, Märkte rechnen fest mit einer Zinserhöhung. An der Wall Street zogen Nvidia und andere KI-Werte die Indizes nach unten, Tesla verlor nach dem Ende der Fusionsgespräche mit SpaceX gut 10 Prozent. Asiens Börsen erholten sich, Chinas Exporte stiegen um 30 Prozent. Anthropic und OpenAI erklärten gemeinsam, ihre Funde zu Schwächen älterer Verschlüsselung seien keine akute Gefahr; Bitcoin erholte sich auf rund 47.000 Dollar. Die Knesset muss bis 14. Dezember über Eisenkots Regierung abstimmen.",
+   "date": "2026-12-08",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "USA",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/",
+     "type": "news",
+     "date": "2026-12-08"
+    },
+    {
+     "id": 2,
+     "title": "Iran war live: Trump says US 'doesn't need to deal with' Tehran anymore",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+     "type": "news",
+     "date": "2026-12-08"
+    },
+    {
+     "id": 3,
+     "title": "Israel's parliament to vote within 7 days on a coalition government, and other Mideast news",
+     "publisher": "AP / KSAT",
+     "url": "https://www.ksat.com/business/2026/12/07/israels-parliament-to-vote-within-7-days-on-a-coalition-government-and-other-mideast-news/",
+     "type": "news",
+     "date": "2026-12-07"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin Price Prediction: Did the Anthropic and OpenAI Statement Spark Sunday's 7% Rebound?",
+     "publisher": "CoinEdition / cryptonews.net",
+     "url": "https://cryptonews.net/news/bitcoin/33860120/",
+     "type": "analysis",
+     "date": "2026-12-08"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Today, December 8, 2026: 1 BTC at $47,110",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-8-2026-1-btc-at-47110-435-lakh-check-latest-bitcoin-rate-in-india-market-trends-price-snapshot-more-333127/",
+     "type": "news",
+     "date": "2026-12-08"
+    }
+   ],
+   "words": 1083,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-07-mittag"
+  },
   {
    "id": "2026-12-07-mittag",
    "file": "2026-12-07-mittag.md",

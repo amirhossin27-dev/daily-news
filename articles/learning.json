@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-07T10:55:00+00:00",
+ "generated": "2026-12-08T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-08-mittag-1",
+   "article_id": "2026-12-08-mittag",
+   "title": "Fed beginnt Zinssitzung, Tesla beendet Fusionsgespräche mit SpaceX, Anthropic und OpenAI äußern sich zu Verschlüsselung",
+   "date": "2026-12-08",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "USA",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Eine Notenbank erhöht die Zinsen, um die Inflation zu bremsen: Kredite werden teurer, Unternehmen und Verbraucher geben weniger aus, die Nachfrage sinkt. Der Preis dafür kann eine schwächere Wirtschaft mit weniger Jobs sein. Genau dieses Dilemma hat die Fed jetzt: hohe Inflation, aber zuletzt ein Stellenabbau."
+  },
   {
    "id": "2026-12-07-mittag-1",
    "article_id": "2026-12-07-mittag",
