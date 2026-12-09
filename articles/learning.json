@@ -1,6 +1,25 @@
 {
- "generated": "2026-12-08T10:55:00+00:00",
+ "generated": "2026-12-09T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-09-mittag-1",
+   "article_id": "2026-12-09-mittag",
+   "title": "Fed entscheidet heute über Zinsen, Knesset stimmt morgen über Eisenkot ab, Iran schließt Ämter wegen Energiemangel",
+   "date": "2026-12-09",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "USA",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Die Fed verkündet ihre Entscheidung um 14 Uhr Ortszeit in Washington, das ist 20 Uhr in Deutschland. Danach erklärt der Fed-Chef in einer Pressekonferenz die Gründe. Oft bewegt diese Pressekonferenz die Märkte stärker als die Zinsentscheidung selbst, weil sie zeigt, was als Nächstes kommen könnte."
+  },
   {
    "id": "2026-12-08-mittag-1",
    "article_id": "2026-12-08-mittag",
