@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-09T10:55:00+00:00",
+ "generated": "2026-12-10T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-10-mittag",
+   "file": "2026-12-10-mittag.md",
+   "title": "Fed erhöht Zinsen auf 4 bis 4,25 Prozent, Nvidia reicht Bericht nach, Knesset stimmt heute über Eisenkot ab",
+   "summary": "Die US-Notenbank hat den Leitzins einstimmig um einen Viertelpunkt auf 4 bis 4,25 Prozent angehoben und signalisiert weitere Schritte. Die Wall Street reagierte gelassen, Asiens Börsen legten zu, Nvidia stieg nach dem nachgereichten Quartalsbericht. Heute um 14 Uhr Ortszeit stimmt die Knesset über Eisenkots Regierung ab, und am Nachmittag folgen die US-Verbraucherpreise. Das US-Militär räumte ein, dass ein abgestürzter F-16-Pilot wegen eines Fehlers eines anderen US-Flugzeugs aussteigen musste. Bitcoin stieg kurz über 50.000 Dollar.",
+   "date": "2026-12-10",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Zinsen",
+    "Märkte",
+    "USA",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Fed raises rates by 0.25 percentage point as Warsh says inflation remains too high",
+     "publisher": "TokenPost",
+     "url": "https://www.tokenpost.com/news/investing/71923",
+     "type": "news",
+     "date": "2026-12-09"
+    },
+    {
+     "id": 2,
+     "title": "Asian stocks climb and US futures fall after the Fed hikes rates",
+     "publisher": "AP / WSLS",
+     "url": "https://www.wsls.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/",
+     "type": "news",
+     "date": "2026-12-10"
+    },
+    {
+     "id": 3,
+     "title": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622",
+     "type": "news",
+     "date": "2026-12-08"
+    },
+    {
+     "id": 4,
+     "title": "Israel's Knesset to hold confidence vote on new Eisenkot government",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+     "type": "news",
+     "date": "2026-12-09"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Today, December 10, 2026: BTC Trades at $48,744",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-10-2026-btc-trades-at-4518-lakh-48744-check-latest-bitcoin-rate-in-india-market-trends-price-snapshot-more-334165/",
+     "type": "news",
+     "date": "2026-12-10"
+    }
+   ],
+   "words": 936,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-09-mittag"
+  },
   {
    "id": "2026-12-09-mittag",
    "file": "2026-12-09-mittag.md",

@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-09T10:55:00+00:00",
+ "generated": "2026-12-10T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-10-mittag-1",
+   "article_id": "2026-12-10-mittag",
+   "title": "Fed erhöht Zinsen auf 4 bis 4,25 Prozent, Nvidia reicht Bericht nach, Knesset stimmt heute über Eisenkot ab",
+   "date": "2026-12-10",
+   "labels": [
+    "Zinsen",
+    "Märkte",
+    "USA",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Iran",
+    "Israel",
+    "Naher Osten",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Die „Punktwolke“ (dot plot) zeigt, wo jedes Mitglied des Fed-Ausschusses den Leitzins in den nächsten Jahren erwartet, jeder Punkt steht für eine Person. Der Mittelwert dieser Punkte gilt als Hinweis auf den künftigen Kurs. Liegt er über dem heutigen Zins, rechnen die Mitglieder mit weiteren Erhöhungen. Bindend ist er aber nicht."
+  },
   {
    "id": "2026-12-09-mittag-1",
    "article_id": "2026-12-09-mittag",
