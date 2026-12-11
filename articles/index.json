@@ -1,6 +1,67 @@
 {
- "generated": "2026-12-10T10:55:00+00:00",
+ "generated": "2026-12-11T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-11-mittag",
+   "file": "2026-12-11-mittag.md",
+   "title": "Eisenkot löst Netanjahu ab, Wall Street stürzt um 3 Prozent, Asiens Börsen brechen ein",
+   "summary": "Gadi Eisenkot ist neuer Regierungschef Israels: Die Knesset sprach ihm mit 58 zu 50 Stimmen das Vertrauen aus, Netanjahu geht in die Opposition. An der Wall Street fielen die Indizes am Donnerstag um rund 3 Prozent, nachdem die US-Inflation bei 3,7 Prozent verharrte und die Fed weitere Erhöhungen angedeutet hatte. Am Freitag folgten Kursstürze in Asien, Kospi und Taiex verloren mehr als 5 Prozent. Öl wurde deutlich billiger, Bitcoin fiel unter 47.000 Dollar.",
+   "date": "2026-12-11",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Naher Osten",
+    "Iran",
+    "Märkte",
+    "Zinsen",
+    "USA",
+    "Wirtschaft",
+    "KI",
+    "Tech",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Gadi Eisenkot becomes Israel's new prime minister, replacing Netanyahu",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+     "type": "news",
+     "date": "2026-12-10"
+    },
+    {
+     "id": 2,
+     "title": "Asian shares sink after inflation report sends US stocks tumbling",
+     "publisher": "AP / KSAT",
+     "url": "https://www.ksat.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+     "type": "news",
+     "date": "2026-12-11"
+    },
+    {
+     "id": 3,
+     "title": "November CPI: Inflation Sticks at 3.7% as the Fed's Interest Rate Battle Gets Tougher",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/10/november-cpi-inflation-sticks-at-3-7-as-the-feds-interest-rate-battle-gets-tougher/",
+     "type": "news",
+     "date": "2026-12-10"
+    },
+    {
+     "id": 4,
+     "title": "U.S. CPI fell in November, but core inflation pressures remained well above Fed's 2% target",
+     "publisher": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+     "type": "news",
+     "date": "2026-12-10"
+    }
+   ],
+   "words": 991,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-10-mittag"
+  },
   {
    "id": "2026-12-10-mittag",
    "file": "2026-12-10-mittag.md",
