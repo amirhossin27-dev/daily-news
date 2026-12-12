@@ -1,6 +1,64 @@
 {
- "generated": "2026-12-11T10:55:00+00:00",
+ "generated": "2026-12-12T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-12-mittag",
+   "file": "2026-12-12-mittag.md",
+   "title": "Trump lädt Eisenkot ins Weiße Haus ein, Wall Street mit Verlustwoche, Iran schließt erneut das Land",
+   "summary": "Am ersten Amtstag des neuen israelischen Regierungschefs Eisenkot lud Trump ihn ins Weiße Haus ein. Eisenkot traf auch Netanjahu und kündigte an, es gebe kein Machtvakuum. Die Wall Street stabilisierte sich am Freitag, beendete die Woche aber mit Verlusten von rund 3 Prozent; der Ölpreis fiel auf ein Vier-Monats-Tief. Iran hat wegen Treibstoffmangels und Grippe erneut einen landesweiten Ruhetag angeordnet, der Verkehr durch Hormus liegt rund 80 Prozent unter Vorkriegsniveau. Bitcoin hält sich bei rund 47.500 Dollar.",
+   "date": "2026-12-12",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Naher Osten",
+    "Iran",
+    "USA",
+    "Märkte",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Trump invites Israel's Eisenkot to the White House as both sides seek to mend ties",
+     "publisher": "AP / News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/11/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/",
+     "type": "news",
+     "date": "2026-12-11"
+    },
+    {
+     "id": 2,
+     "title": "How major US stock indexes fared Friday 12/11/2026",
+     "publisher": "AP / Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
+     "type": "data",
+     "date": "2026-12-11"
+    },
+    {
+     "id": 3,
+     "title": "Iran orders another nationwide shutdown over flu and fuel crises",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612052272",
+     "type": "news",
+     "date": "2026-12-11"
+    },
+    {
+     "id": 4,
+     "title": "Daily Market Update for Dec 12, 2026",
+     "publisher": "CoinCodex",
+     "url": "https://coincodex.com/article/96875/daily-market-update-for-december-12-2026/",
+     "type": "data",
+     "date": "2026-12-12"
+    }
+   ],
+   "words": 890,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-11-mittag"
+  },
   {
    "id": "2026-12-11-mittag",
    "file": "2026-12-11-mittag.md",
