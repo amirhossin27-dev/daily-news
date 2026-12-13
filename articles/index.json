@@ -1,6 +1,71 @@
 {
- "generated": "2026-12-12T10:55:00+00:00",
+ "generated": "2026-12-13T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-13-mittag",
+   "file": "2026-12-13-mittag.md",
+   "title": "Bessent verhöhnt Irans Energiekrise, Peseschkian kontert, Netanjahu-Lager protestiert in Tel Aviv",
+   "summary": "Zwischen Washington und Teheran ist ein Wortgefecht über Irans Stromausfälle entbrannt: US-Finanzminister Bessent spottete, Präsident Peseschkian antwortete in Großbuchstaben. In Iran herrscht Frost, der Gasverbrauch erreicht 84 Prozent der Förderung. In Tel Aviv demonstrierten am Samstagabend Netanjahus Anhänger gegen die neue Regierung, wenige hundert Meter entfernt Unterstützer Eisenkots. Am Montag soll die Untersuchungskommission zum 7. Oktober beschlossen werden. Bitcoin stieg auf gut 48.400 Dollar.",
+   "date": "2026-12-13",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Iran",
+    "USA",
+    "Energie",
+    "Israel",
+    "Naher Osten",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts",
+     "type": "news",
+     "date": "2026-12-12"
+    },
+    {
+     "id": 2,
+     "title": "Middle East latest: Scott Bessent says Iran using national holidays to mask 'economic malpractice'",
+     "publisher": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/13/live-latest-iran-war-economy/",
+     "type": "news",
+     "date": "2026-12-13"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Araghchi arrives in Libya; Houthi downed near Riyadh",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+     "type": "news",
+     "date": "2026-12-13"
+    },
+    {
+     "id": 4,
+     "title": "Netanyahu's camp protests at Kaplan as bereaved families rally for Eisenkot gov't nearby",
+     "publisher": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951",
+     "type": "news",
+     "date": "2026-12-12"
+    },
+    {
+     "id": 5,
+     "title": "Daily Market Update for Dec 13, 2026",
+     "publisher": "CoinCodex",
+     "url": "https://coincodex.com/article/96883/daily-market-update-for-december-13-2026",
+     "type": "data",
+     "date": "2026-12-13"
+    }
+   ],
+   "words": 861,
+   "reading_minutes": 4,
+   "previous_id": "2026-12-12-mittag"
+  },
   {
    "id": "2026-12-12-mittag",
    "file": "2026-12-12-mittag.md",
