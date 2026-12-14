@@ -1,6 +1,72 @@
 {
- "generated": "2026-12-13T10:55:00+00:00",
+ "generated": "2026-12-14T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-14-mittag",
+   "file": "2026-12-14-mittag.md",
+   "title": "Eisenkot setzt Untersuchung zum 7. Oktober ein, Trump droht mit neuen Iran-Angriffen, Asiens Börsen erholen sich",
+   "summary": "Israels Regierung will heute eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober beschließen. Trump sagte, die USA könnten „in die Offensive gehen und alles beenden“, und will Eisenkot laut Axios nächste Woche in Mar-a-Lago treffen. Asiens Börsen legten zum Wochenstart zu, der Nikkei um 2,1 Prozent, US-Futures stiegen. Die Huthi-Angriffe belasten Saudi-Arabiens Wirtschaft, der Kronprinz sagte die Teilnahme am G20-Gipfel ab. Bitcoin hält sich knapp unter 48.000 Dollar.",
+   "date": "2026-12-14",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Märkte",
+    "Energie",
+    "Tech",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Israel's Eisenkot to establish inquiry into October 7 attack failures",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
+     "type": "news",
+     "date": "2026-12-13"
+    },
+    {
+     "id": 2,
+     "title": "Trump: US may launch new strikes to finish Iran war",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-14"
+    },
+    {
+     "id": 3,
+     "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
+     "type": "news",
+     "date": "2026-12-14"
+    },
+    {
+     "id": 4,
+     "title": "Iran Update: December 12, 2026",
+     "publisher": "ISW / Critical Threats",
+     "url": "https://www.criticalthreats.org/analysis/iran-update-december-12-2026",
+     "type": "analysis",
+     "date": "2026-12-12"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Today, Dec. 14, 2026: Is BTC Stabilizing Near $48K?",
+     "publisher": "Phemex",
+     "url": "https://phemex.com/blogs/bitcoin-price-analysis-dec-14-2026-etf-flows",
+     "type": "data",
+     "date": "2026-12-14"
+    }
+   ],
+   "words": 1036,
+   "reading_minutes": 5,
+   "previous_id": "2026-12-13-mittag"
+  },
   {
    "id": "2026-12-13-mittag",
    "file": "2026-12-13-mittag.md",
