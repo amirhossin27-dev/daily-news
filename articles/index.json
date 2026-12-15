@@ -1,6 +1,58 @@
 {
- "generated": "2026-12-14T10:55:00+00:00",
+ "generated": "2026-12-15T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-15-mittag",
+   "file": "2026-12-15-mittag.md",
+   "title": "KI-Ausverkauf trifft Asien, EU bestraft iranische Cyber-Einheit, Katz kritisiert Eisenkot",
+   "summary": "Neue Verkäufe von KI-Aktien drückten Wall Street am Montag um 1,2 Prozent und den südkoreanischen Kospi am Dienstag um 4,3 Prozent. Für Anthropic endet heute die Haltefrist nach dem Börsengang. Die EU hat drei IRGC-Offiziere und eine Cyber-Einheit wegen Angriffen auf französische Supermärkte sanktioniert. Golfstaaten verurteilen Drohnenangriffe Irans auf Kuwait. Ex-Verteidigungsminister Katz wirft Premier Eisenkot vor, einen Angriff auf Iran verhindert zu haben. Beim G20-Gipfel in Miami meldete Trump einen Handelsdeal mit Vietnam.",
+   "date": "2026-12-15",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Europa",
+    "Israel",
+    "Naher Osten",
+    "Geopolitik",
+    "Energie",
+    "Krypto"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian stocks drop after Wall Street ends lower in a shaky day of trading",
+     "publisher": "AP / News4JAX",
+     "url": "https://www.news4jax.com/business/2026/12/15/asian-stocks-drop-after-wall-street-ends-lower-in-a-shaky-day-of-trading/",
+     "type": "news",
+     "date": "2026-12-15"
+    },
+    {
+     "id": 2,
+     "title": "EU sanctions IRGC officials and cyber unit; Iran's army says four tankers hit mines",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-14"
+    },
+    {
+     "id": 3,
+     "title": "G20 Summit in Miami live updates: World leaders gather as South Florida faces major disruptions",
+     "publisher": "CBS News Miami",
+     "url": "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/",
+     "type": "news",
+     "date": "2026-12-14"
+    }
+   ],
+   "words": 1609,
+   "reading_minutes": 8,
+   "previous_id": "2026-12-14-mittag"
+  },
   {
    "id": "2026-12-14-mittag",
    "file": "2026-12-14-mittag.md",
