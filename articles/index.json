@@ -1,6 +1,68 @@
 {
- "generated": "2026-12-15T10:55:00+00:00",
+ "generated": "2026-12-16T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-16-mittag",
+   "file": "2026-12-16-mittag.md",
+   "title": "Nvidia verliert weiter, Oracle springt an, neue Angriffe auf Tanker in Hormus",
+   "summary": "Wall Street fiel am Dienstag erneut, der Nasdaq liegt nun im Jahresminus. Nvidia verlor 3,6 Prozent, Oracle stieg nach starken Zahlen um 9,9 Prozent. Asiens Börsen zeigten sich am Mittwoch uneinheitlich. In der Straße von Hormus wurden ein LNG-Tanker und ein katarischer Gastanker getroffen. Iran schickt in der Provinz Fars Behörden ins Homeoffice, um Treibstoff zu sparen. EU-Außenbeauftragte Kallas war in Jerusalem. Bitcoin notiert bei rund 45.000 Dollar.",
+   "date": "2026-12-16",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Zinsen",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Energie",
+    "Geopolitik",
+    "Europa",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/16/asian-stocks-are-mixed-after-losses-in-major-technology-stocks-deepen-on-wall-st/",
+     "type": "news",
+     "date": "2026-12-16"
+    },
+    {
+     "id": 2,
+     "title": "Live: Iran could soon target US ships enforcing naval blockade, army official says",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-15"
+    },
+    {
+     "id": 3,
+     "title": "Board of Peace says Netanyahu already agreed to its Gaza plan, after he accused Eisenkot of 'capitulating'",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+     "type": "news",
+     "date": "2026-12-16"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin and crypto prices on December 16, 2026",
+     "publisher": "FinFly.news",
+     "url": "https://finfly.news/en/crypto/crypto-prices-2026-12-16",
+     "type": "data",
+     "date": "2026-12-16"
+    }
+   ],
+   "words": 1591,
+   "reading_minutes": 8,
+   "previous_id": "2026-12-15-mittag"
+  },
   {
    "id": "2026-12-15-mittag",
    "file": "2026-12-15-mittag.md",
