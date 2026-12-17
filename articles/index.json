@@ -1,6 +1,65 @@
 {
- "generated": "2026-12-16T10:55:00+00:00",
+ "generated": "2026-12-17T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-17-mittag",
+   "file": "2026-12-17-mittag.md",
+   "title": "Chipaktien drehen die Börsen ins Plus, Iran droht mit Bruch der Seeblockade, Irak geht gegen Miliz vor",
+   "summary": "Wall Street hatte am Mittwoch den besten Tag seit Wochen, getrieben von Chipwerten wie AMD und Micron. In Asien sprang der Nikkei um 3 Prozent. Der Ölpreis stieg wieder deutlich. Iranische Politiker drohen, die US-Seeblockade militärisch zu brechen. Iraks Premier soll drei Brigaden der Kataib Hisbollah aufgelöst haben. Ein Huthi-Angriff traf ein saudisches Kraftwerk. Bitcoin fiel auf rund 44.000 Dollar.",
+   "date": "2026-12-17",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares advance, led by tech stocks after Wall Street rallies to its best day in weeks",
+     "publisher": "AP / Click2Houston",
+     "url": "https://www.click2houston.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "id": 2,
+     "title": "Live: Iran could soon target US ships enforcing naval blockade, army official says",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-16"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "id": 4,
+     "title": "Crypto Markets Face Pressure on Dec 17, 2026",
+     "publisher": "Pickaxe",
+     "url": "https://www.pickaxe.io/resources/news/crypto-markets-face-pressure-on-dec-17-2026",
+     "type": "analysis",
+     "date": "2026-12-17"
+    }
+   ],
+   "words": 1602,
+   "reading_minutes": 8,
+   "previous_id": "2026-12-16-mittag"
+  },
   {
    "id": "2026-12-16-mittag",
    "file": "2026-12-16-mittag.md",
