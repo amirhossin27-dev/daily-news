@@ -1,6 +1,75 @@
 {
- "generated": "2026-12-17T10:55:00+00:00",
+ "generated": "2026-12-18T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-18-mittag",
+   "file": "2026-12-18-mittag.md",
+   "title": "Nvidia springt um 12 Prozent, Notenbanken erhöhen Zinsen, Iran trifft acht Tanker an einem Tag",
+   "summary": "Der S&P 500 hatte am Donnerstag mit plus 3,2 Prozent seinen zweitbesten Tag des Jahres, Nvidia stieg um 11,9 Prozent. Die Bank of Japan hob den Leitzins auf 1,5 Prozent, die EZB erhöhte ebenfalls, die Bank of England hielt still. Am Golf wurden laut Reuters an einem Tag mindestens acht Öltanker getroffen, so viele wie nie seit Kriegsbeginn. Eisenkot trifft Trump am Dienstag in Florida. Bitcoin hat 2026 rund die Hälfte seines Werts verloren.",
+   "date": "2026-12-18",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Europa",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+     "type": "news",
+     "date": "2026-12-18"
+    },
+    {
+     "id": 2,
+     "title": "Iran attacks most tankers in single day since start of war",
+     "publisher": "Al Jazeera / Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+     "type": "news",
+     "date": "2026-12-18"
+    },
+    {
+     "id": 4,
+     "title": "Live: London summons Tehran's envoy over campaign of violence against critics",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-17"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin slumps over 20% in December, loses half its value in 2026",
+     "publisher": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bitcoin-slumps-over-20-in-december-loses-half-its-value-in-2026/",
+     "type": "analysis",
+     "date": "2026-12-18"
+    }
+   ],
+   "words": 1535,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-17-mittag"
+  },
   {
    "id": "2026-12-17-mittag",
    "file": "2026-12-17-mittag.md",

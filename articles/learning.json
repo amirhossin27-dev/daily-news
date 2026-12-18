@@ -1,6 +1,50 @@
 {
- "generated": "2026-12-17T10:55:00+00:00",
+ "generated": "2026-12-18T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-18-mittag-1",
+   "article_id": "2026-12-18-mittag",
+   "title": "Nvidia springt um 12 Prozent, Notenbanken erhöhen Zinsen, Iran trifft acht Tanker an einem Tag",
+   "date": "2026-12-18",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Europa",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Steigt eine einzelne Aktie wie Nvidia um fast 12 Prozent, kann sie einen ganzen Index nach oben ziehen. Der S&P 500 gewichtet Unternehmen nach ihrem Börsenwert. Je größer eine Firma ist, desto stärker zählt ihre Kursbewegung für den Index."
+  },
+  {
+   "id": "2026-12-18-mittag-2",
+   "article_id": "2026-12-18-mittag",
+   "title": "Nvidia springt um 12 Prozent, Notenbanken erhöhen Zinsen, Iran trifft acht Tanker an einem Tag",
+   "date": "2026-12-18",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Europa",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Erhöht eine Notenbank den Leitzins, werden Kredite teurer. Das soll die Nachfrage dämpfen und so die Inflation senken. Für Sparer steigen meist die Zinsen auf Tagesgeld und Festgeld, für Kreditnehmer werden neue Darlehen teurer."
+  },
   {
    "id": "2026-12-17-mittag-1",
    "article_id": "2026-12-17-mittag",
