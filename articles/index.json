@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-18T10:55:00+00:00",
+ "generated": "2026-12-19T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-19-mittag",
+   "file": "2026-12-19-mittag.md",
+   "title": "Berliner Hormus-Gespräche, Iran fordert Entschädigung von Golfstaaten, Ethereum springt über 1.500 Dollar",
+   "summary": "In Berlin berieten Außenminister über die Freiheit der Schifffahrt in Hormus; Großbritannien will den Iran-Krieg Anfang 2027 diplomatisch beenden. Der Schiffsverkehr durch die Meerenge liegt laut UKMTO 80 Prozent unter Vorkriegsniveau. Iran fordert Entschädigung von fünf arabischen Staaten. Wall Street schloss am Hexensabbat-Freitag fester, Micron fiel trotz Rekordumsatz. Ethereum stieg in 24 Stunden um gut 9 Prozent, Bitcoin auf rund 46.900 Dollar.",
+   "date": "2026-12-19",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Europa",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Stock Market Today, December 18, 2026: Stocks Close Higher Despite Memory Chip Losses",
+     "publisher": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026",
+     "type": "analysis",
+     "date": "2026-12-18"
+    },
+    {
+     "id": 2,
+     "title": "Live: IRGC warns ships over Hormuz transit, accuses US of pressuring them",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-18"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons",
+     "type": "news",
+     "date": "2026-12-19"
+    },
+    {
+     "id": 4,
+     "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war",
+     "type": "analysis",
+     "date": "2026-12-18"
+    },
+    {
+     "id": 5,
+     "title": "Crypto Price Analysis, BTC, ETH, PEPE, SOL and SUI, Dec. 19: Ethereum closes above $1,500 as Bitcoin rebounds to $46,881",
+     "publisher": "The Crypto Basic",
+     "url": "https://thecryptobasic.com/2026/12/19/crypto-price-analysis-btc-eth-pepe-sol-and-sui-dec-19-ethereum-closes-above-1500-as-bitcoin-rebounds-to-46881/",
+     "type": "data",
+     "date": "2026-12-19"
+    }
+   ],
+   "words": 1399,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-18-mittag"
+  },
   {
    "id": "2026-12-18-mittag",
    "file": "2026-12-18-mittag.md",
