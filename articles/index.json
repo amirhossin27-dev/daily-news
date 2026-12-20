@@ -1,6 +1,63 @@
 {
- "generated": "2026-12-19T10:55:00+00:00",
+ "generated": "2026-12-20T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-20-mittag",
+   "file": "2026-12-20-mittag.md",
+   "title": "Gewalt bei größter Protestkundgebung gegen Eisenkot, Rubio sieht kein Kriegsende, Bitcoin unter Quanten-Sorgen",
+   "summary": "Bei der bisher größten Kundgebung gegen die Regierung Eisenkot blockierten Netanjahu-Anhänger in Tel Aviv stundenlang die Ayalon-Autobahn; die Polizei meldet 45 Festnahmen und 43 verletzte Beamte. US-Außenminister Rubio sagt, ein Ende des Iran-Kriegs sei nicht näher gerückt. Iran meldet vier weitere Minentreffer in Hormus. Im US-Kongress wächst Widerstand gegen ein Waffengeschäft mit Israel. Bitcoin notiert bei rund 46.400 Dollar.",
+   "date": "2026-12-20",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Tech"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Thousands join Israel's biggest protest yet against new government",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+     "type": "news",
+     "date": "2026-12-20"
+    },
+    {
+     "id": 2,
+     "title": "Ayalon Highway reopens to traffic after 6 hours; police: 45 arrested, 43 police officers hurt",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-20-2026/",
+     "type": "news",
+     "date": "2026-12-20"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes",
+     "type": "news",
+     "date": "2026-12-20"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin Price Today, December 20, 2026: BTC Trades at $46,379",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-20-2026-btc-trades-at-46379-4285-lakh-check-latest-bitcoin-price-in-usd-and-inr-market-trends-price-snapshot-more-338693/",
+     "type": "data",
+     "date": "2026-12-20"
+    }
+   ],
+   "words": 1347,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-19-mittag"
+  },
   {
    "id": "2026-12-19-mittag",
    "file": "2026-12-19-mittag.md",

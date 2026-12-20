@@ -1,6 +1,42 @@
 {
- "generated": "2026-12-19T10:55:00+00:00",
+ "generated": "2026-12-20T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-20-mittag-1",
+   "article_id": "2026-12-20-mittag",
+   "title": "Gewalt bei größter Protestkundgebung gegen Eisenkot, Rubio sieht kein Kriegsende, Bitcoin unter Quanten-Sorgen",
+   "date": "2026-12-20",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Tech"
+   ],
+   "text": "In Israel kann eine Regierung im Amt sein, auch wenn nicht alle Parteien, die sie stützen, Minister stellen. Man spricht dann von Unterstützung „von außen“. Die arabischen Parteien sitzen nicht im Kabinett, haben Eisenkot aber bei der Vertrauensabstimmung ihre Stimmen gegeben."
+  },
+  {
+   "id": "2026-12-20-mittag-2",
+   "article_id": "2026-12-20-mittag",
+   "title": "Gewalt bei größter Protestkundgebung gegen Eisenkot, Rubio sieht kein Kriegsende, Bitcoin unter Quanten-Sorgen",
+   "date": "2026-12-20",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Tech"
+   ],
+   "text": "Bitcoin ist durch Kryptografie geschützt, die heutige Computer praktisch nicht knacken können. Leistungsfähige Quantencomputer könnten das in Zukunft ändern. Besonders gefährdet wären Adressen, deren öffentlicher Schlüssel schon bekannt ist. Deshalb verschieben manche Besitzer ihre Bitcoin auf neue Adressen, und Entwickler arbeiten an quantensicheren Verfahren."
+  },
   {
    "id": "2026-12-19-mittag-1",
    "article_id": "2026-12-19-mittag",
