@@ -1,6 +1,65 @@
 {
- "generated": "2026-12-20T10:55:00+00:00",
+ "generated": "2026-12-21T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-21-mittag",
+   "file": "2026-12-21-mittag.md",
+   "title": "Asiens Börsen setzen Rally fort, Iran schließt Behörden wegen Energiemangel, Bitcoin vor schlechtestem Jahr seit 2022",
+   "summary": "Nach der besten Drei-Tage-Serie des S&P 500 seit April 2025 legten Asiens Börsen am Montag zu, Kospi und Taiex um fast 3 Prozent. Japans Rüstungswerte stiegen nach einer neuen Sicherheitsstrategie. Brent kletterte über 90 Dollar. Iran schließt am Dienstag landesweit Behörden, um Energie zu sparen, und hat einen neuen Ölminister. In Beirut gab es bei einer Hisbollah-Kundgebung einen Toten. Bitcoin liegt 2026 rund 48 Prozent im Minus.",
+   "date": "2026-12-21",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Zinsen"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares advance after US stocks rallied to their best 3-day stretch since April 2025",
+     "publisher": "AP / Click2Houston",
+     "url": "https://www.click2houston.com/business/2026/12/21/asian-shares-advance-after-us-stocks-rallied-to-their-best-3-day-stretch-since-april-2025/",
+     "type": "news",
+     "date": "2026-12-21"
+    },
+    {
+     "id": 2,
+     "title": "Live: Iran eyes alternative export routes as parliament confirms new oil minister",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612126297",
+     "type": "news",
+     "date": "2026-12-20"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
+     "type": "news",
+     "date": "2026-12-21"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin Price $45,900: On Course for Worst Year Since 2022",
+     "publisher": "FinanceFeeds",
+     "url": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
+     "type": "analysis",
+     "date": "2026-12-21"
+    }
+   ],
+   "words": 1398,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-20-mittag"
+  },
   {
    "id": "2026-12-20-mittag",
    "file": "2026-12-20-mittag.md",
