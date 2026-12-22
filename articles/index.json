@@ -1,6 +1,74 @@
 {
- "generated": "2026-12-21T10:55:00+00:00",
+ "generated": "2026-12-22T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-22-mittag",
+   "file": "2026-12-22-mittag.md",
+   "title": "Kongress verschärft Chipexporte nach China, Drohnenangriff im Irak tötet Iraner, Eisenkot trifft Trump",
+   "summary": "Das US-Repräsentantenhaus hat ein Gesetz gegen den Export modernster Chips nach China beschlossen; Asiens Chipwerte fielen, Kospi und Taiex verloren je 2,2 Prozent. Anthropic fiel am ersten Tag im Nasdaq 100 um 4,2 Prozent. Ein Drohnenangriff im Süden des Irak tötete einen Kommandeur der Kataib Hisbollah und drei Iraner; Teheran droht mit Rache. Die Revolutionsgarden melden einen Angriff auf Kuwait. Eisenkot trifft Trump heute in Mar-a-Lago.",
+   "date": "2026-12-22",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Zinsen",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares mostly fall after US approves chip exports controls on China",
+     "publisher": "AP / Click2Houston",
+     "url": "https://www.click2houston.com/business/2026/12/22/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "id": 2,
+     "title": "Iran war live: Rezaei vows 'painful revenge' after deadly strike in Iraq",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "id": 3,
+     "title": "Iraq orders probe after 'flagrant violation' drone strike kills four",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four",
+     "type": "news",
+     "date": "2026-12-21"
+    },
+    {
+     "id": 4,
+     "title": "Assassinated Iranian scientist was leading Tehran's chemical weapons program — report",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-22-2026",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Price Today, December 22, 2026: BTC Trades at ₹41.53 Lakh ($44,884)",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-22-2026-btc-trades-at-4153-lakh-44884-is-bitcoin-heading-for-a-major-price-move-next-check-latest-bitcoin-price-market-trends-more-339477/",
+     "type": "data",
+     "date": "2026-12-22"
+    }
+   ],
+   "words": 1395,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-21-mittag"
+  },
   {
    "id": "2026-12-21-mittag",
    "file": "2026-12-21-mittag.md",

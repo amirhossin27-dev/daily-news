@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-21T10:55:00+00:00",
+ "generated": "2026-12-22T10:55:00+00:00",
  "items": [
+  {
+   "id": "2026-12-22-mittag-1",
+   "article_id": "2026-12-22-mittag",
+   "title": "Kongress verschärft Chipexporte nach China, Drohnenangriff im Irak tötet Iraner, Eisenkot trifft Trump",
+   "date": "2026-12-22",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Zinsen",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "text": "Exportkontrollen sind staatliche Regeln, die den Verkauf bestimmter Waren ins Ausland beschränken oder verbieten. Bei Hochleistungschips will die US-Regierung verhindern, dass China damit seine KI oder sein Militär stärkt. Für Chiphersteller kann das bedeuten, dass ein großer Absatzmarkt wegfällt."
+  },
   {
    "id": "2026-12-21-mittag-1",
    "article_id": "2026-12-21-mittag",
