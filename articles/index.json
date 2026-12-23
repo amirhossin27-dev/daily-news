@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-22T10:55:00+00:00",
+ "generated": "2026-12-23T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-23-mittag",
+   "file": "2026-12-23-mittag.md",
+   "title": "Chip-Gesetz drückt Nvidia, Trump will Iran-Krieg „fast abschließen“, Bitcoin springt über 47.000 Dollar",
+   "summary": "Nach dem Chip-Gesetz des Kongresses fielen Nvidia um 4,6 und AMD um 5,8 Prozent; S&P Global stufte Nvidias Kreditwürdigkeit herab. Taiwans Börse verlor 3 Prozent. Trump schrieb, er sei „sehr nah dran“, den Iran-Krieg abzuschließen, zweifelt aber an einem Regimewechsel. Iran droht nach dem tödlichen Drohnenangriff im Irak mit Vergeltung, die US-Marine setzte ein Schiff im Golf von Oman fest. Bitcoin stieg in 24 Stunden um gut 5 Prozent.",
+   "date": "2026-12-23",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Asian shares are mixed after chip stocks sank on Wall Street",
+     "publisher": "AP / ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street/",
+     "type": "news",
+     "date": "2026-12-23"
+    },
+    {
+     "id": 2,
+     "title": "Live: Trump voices skepticism over Iran regime change ahead of Eisenkot talks",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612223424",
+     "type": "news",
+     "date": "2026-12-22"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response",
+     "type": "news",
+     "date": "2026-12-23"
+    },
+    {
+     "id": 4,
+     "title": "ZEC up +18.25%, BTC +5.11%, Zcash is The Coin of The Day - Daily Market Update for Dec 23, 2026",
+     "publisher": "CoinCodex",
+     "url": "https://coincodex.com/article/97390/daily-market-update-for-december-23-2026/",
+     "type": "data",
+     "date": "2026-12-23"
+    }
+   ],
+   "words": 1423,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-22-mittag"
+  },
   {
    "id": "2026-12-22-mittag",
    "file": "2026-12-22-mittag.md",
