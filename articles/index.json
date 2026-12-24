@@ -1,6 +1,66 @@
 {
- "generated": "2026-12-23T10:55:00+00:00",
+ "generated": "2026-12-24T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-24-mittag",
+   "file": "2026-12-24-mittag.md",
+   "title": "Trump gibt Eisenkot freie Hand bei Hamas, USA und China verlängern Handelsfrieden, Bitcoin vor großem Optionsverfall",
+   "summary": "Nach dem Treffen in Mar-a-Lago sagt Trump, er habe keinen unmittelbaren Plan für neue Angriffe auf Iran, unterstütze Israel aber, falls die Hamas sich nicht entwaffnet. Die USA und China verlängern ihre Handelswaffenruhe bis zum 10. Juli. Wall Street stieg, Nvidia legte 4,4 Prozent zu, der Ölpreis fiel. Iran meldet vier weitere Minentreffer in Hormus, Saudi-Arabien wehrte Huthi-Drohnen auf Riad ab. Bitcoin notiert vor dem Optionsverfall am Weihnachtstag bei rund 47.000 Dollar.",
+   "date": "2026-12-24",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Geopolitik",
+    "Märkte",
+    "Tech",
+    "KI",
+    "Zinsen",
+    "Energie",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting",
+     "type": "news",
+     "date": "2026-12-23"
+    },
+    {
+     "id": 2,
+     "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+     "publisher": "AP / News4JAX",
+     "url": "https://www.news4jax.com/business/2026/12/24/asian-shares-advance-on-us-china-trade-truce-extension-and-a-rally-by-us-stocks/",
+     "type": "news",
+     "date": "2026-12-24"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz",
+     "type": "news",
+     "date": "2026-12-24"
+    },
+    {
+     "id": 4,
+     "title": "Bitcoin Price Today, December 24, 2026: BTC Trades at $47,142",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-24-2026-btc-trades-at-47142-4378-lakh-will-bitcoin-surge-higher-or-face-another-price-correction-check-latest-cryptocurrency-market-trends-more-340242/",
+     "type": "data",
+     "date": "2026-12-24"
+    }
+   ],
+   "words": 1355,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-23-mittag"
+  },
   {
    "id": "2026-12-23-mittag",
    "file": "2026-12-23-mittag.md",
