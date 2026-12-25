@@ -1,6 +1,73 @@
 {
- "generated": "2026-12-24T10:55:00+00:00",
+ "generated": "2026-12-25T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-25-mittag",
+   "file": "2026-12-25-mittag.md",
+   "title": "Wall Street schließt Heiligabend im Plus, Tanker vor Oman getroffen, Bitcoin nähert sich 50.000 Dollar",
+   "summary": "Am verkürzten Heiligabend-Handel stieg der Dow Jones auf 50.539 Punkte, der S&P 500 schloss die Woche mit fast 1,8 Prozent Plus. Vor Oman wurde ein Tanker von einem Geschoss getroffen, zwei indische Seeleute werden vermisst. Kuwait wehrt nach eigenen Angaben Drohnenangriffe ab. Irans Außenminister knüpft die Öffnung der Straße von Hormus an ein Ende des Kriegs. Bitcoin stieg vor dem großen Optionsverfall auf rund 49.700 Dollar.",
+   "date": "2026-12-25",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Tech",
+    "KI",
+    "USA",
+    "Iran",
+    "Naher Osten",
+    "Energie",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+     "publisher": "N Globe",
+     "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24",
+     "type": "news",
+     "date": "2026-12-24"
+    },
+    {
+     "id": 2,
+     "title": "Iran live updates: Tanker attacked near Oman with 'multiple casualties,' UKMTO says",
+     "publisher": "ABC News",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+     "type": "news",
+     "date": "2026-12-24"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Araghchi says reopening of Hormuz depends on US ending war",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+     "type": "news",
+     "date": "2026-12-25"
+    },
+    {
+     "id": 4,
+     "title": "Are the US and Israel shifting strategy in the war on Iran?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran",
+     "type": "analysis",
+     "date": "2026-12-23"
+    },
+    {
+     "id": 5,
+     "title": "Bitcoin Rises to $49,700 Ahead of $10.8 Billion Options Expiry",
+     "publisher": "ForkLog",
+     "url": "https://forklog.com/en/bitcoin-rises-to-49700-ahead-of-10-8-billion-options-expiry/",
+     "type": "news",
+     "date": "2026-12-25"
+    }
+   ],
+   "words": 1260,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-24-mittag"
+  },
   {
    "id": "2026-12-24-mittag",
    "file": "2026-12-24-mittag.md",
