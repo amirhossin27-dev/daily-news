@@ -1,6 +1,87 @@
 {
- "generated": "2026-12-25T10:55:00+00:00",
+ "generated": "2026-12-26T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-26-mittag",
+   "file": "2026-12-26-mittag.md",
+   "title": "Iran sieht keine ernsthaften Waffenstillstandsgespräche, US-Kriegsschiff vor Kuba, Katar kauft US-Gas",
+   "summary": "Irans Außenminister Araghchi sagt, mit Washington gebe es derzeit keine ernsthaften Verhandlungen über einen Waffenstillstand. Katar verurteilt einen Angriff auf seinen Flüssiggastanker Al Shamal und sichert sich US-Gas ab 2030. Vor Kubas Küste wurde ein US-Kriegsschiff gefilmt, Trump will in den nächsten Wochen über einen Militäreinsatz entscheiden. Bitcoin fällt nach dem Optionsverfall wieder unter 50.000 Dollar.",
+   "date": "2026-12-26",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Iran war live: Tehran says has seen no serious US moves on ceasefire talks",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 2,
+     "title": "Live - Qatar turns to US gas as Iran war halves its LNG exports",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 3,
+     "title": "Iran War Updates: Iraqi Group Claims Kuwait Attack; Qatar Condemns Tanker Strike",
+     "publisher": "India News Network",
+     "url": "https://www.indianewsnetwork.com/en/iran-war-updates-iraqi-group-claims-kuwait-attack-qatar-condemns-tanker-strike-20261226",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 4,
+     "title": "US-Israel-Iran War Latest Live Updates: Iran's FM Rules Out Serious Ceasefire Talks With US as Yemen's Taiz Faces Mass Displacement",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/world/us-israel-iran-war-latest-live-updates-irans-fm-rules-out-serious-ceasefire-talks-with-us-as-yemens-taiz-faces-mass-displacement-amid-regional-tensions-escalate-341133/",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 5,
+     "title": "US warship seen near Cuba after Trump's latest threat: What we know so far",
+     "publisher": "Al Jazeera",
+     "url": "https://aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far",
+     "type": "analysis",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 6,
+     "title": "Times of Israel Liveblog, 26. Dezember 2026",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-26-2026",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 7,
+     "title": "Bitcoin's 19.35% monthly drop leaves its recovery under pressure",
+     "publisher": "The Cryptonomist",
+     "url": "https://en.cryptonomist.ch/2026/12/26/bitcoin-price-s-monthly-drop-leaves-recovery-december-26-2026/",
+     "type": "analysis",
+     "date": "2026-12-26"
+    }
+   ],
+   "words": 1491,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-25-mittag"
+  },
   {
    "id": "2026-12-25-mittag",
    "file": "2026-12-25-mittag.md",
