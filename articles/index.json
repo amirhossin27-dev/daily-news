@@ -1,6 +1,95 @@
 {
- "generated": "2026-12-26T10:55:00+00:00",
+ "generated": "2026-12-27T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-27-mittag",
+   "file": "2026-12-27-mittag.md",
+   "title": "Krawalle bei Netanjahu-Kundgebung in Tel Aviv, Israel tötet Hisbollah-Stabschef, Bitcoin mit Wochenplus",
+   "summary": "Eine Kundgebung von Netanjahu-Anhängern gegen die Regierung Eisenkot in Tel Aviv endete in Krawallen mit 31 verletzten Polizisten. Israel hat nach eigenen Angaben den Stabschef der Hisbollah bei Beirut getötet. Iran bekennt sich zum Atomwaffensperrvertrag und meldet drei brennende Tanker vor Hormus. Bitcoin beendet die Woche mit 4,7 Prozent Plus, das Jahr bleibt tiefrot.",
+   "date": "2026-12-27",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Israel",
+    "Naher Osten",
+    "Iran",
+    "USA",
+    "Geopolitik",
+    "Energie",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Times of Israel Liveblog, 27. Dezember 2026",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-december-27-2026/",
+     "type": "news",
+     "date": "2026-12-27"
+    },
+    {
+     "id": 2,
+     "title": "US-Iran War Live Updates: Massive Anti-Government Protests in Israel Erupt Into Violence",
+     "publisher": "The Sunday Guardian",
+     "url": "https://sundayguardianlive.com/world/us-iran-war-live-updates-massive-anti-government-protests-in-israel-erupt-into-violence-leaving-31-police-officers-injured-and-around-100-arrested-341670",
+     "type": "news",
+     "date": "2026-12-27"
+    },
+    {
+     "id": 3,
+     "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+     "type": "news",
+     "date": "2026-12-27"
+    },
+    {
+     "id": 4,
+     "title": "Live - Iran says no serious ceasefire talks underway with US as war passes 300 days",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "type": "news",
+     "date": "2026-12-26"
+    },
+    {
+     "id": 5,
+     "title": "As Trump again threatens Iran, what are the war's prospects in 2027?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027",
+     "type": "analysis",
+     "date": "2026-12-25"
+    },
+    {
+     "id": 6,
+     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+     "publisher": "Fox News",
+     "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+     "type": "news",
+     "date": "2026-12-24"
+    },
+    {
+     "id": 7,
+     "title": "Crypto market week 52: Zcash tops the gainers before New Year",
+     "publisher": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-week-52-2026/",
+     "type": "data",
+     "date": "2026-12-27"
+    },
+    {
+     "id": 8,
+     "title": "Merry Christmas: Crypto's 2026 in Five Numbers",
+     "publisher": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-year-in-review-2026-christmas/",
+     "type": "analysis",
+     "date": "2026-12-24"
+    }
+   ],
+   "words": 1432,
+   "reading_minutes": 7,
+   "previous_id": "2026-12-26-mittag"
+  },
   {
    "id": "2026-12-26-mittag",
    "file": "2026-12-26-mittag.md",
