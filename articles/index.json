@@ -1,6 +1,97 @@
 {
- "generated": "2026-12-27T10:55:00+00:00",
+ "generated": "2026-12-28T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-28-mittag",
+   "file": "2026-12-28-mittag.md",
+   "title": "DAX startet mit Plus nach Weihnachten, USA boten Iran direkte Gespräche an, Hormus bleibt gefährlich",
+   "summary": "Der DAX stieg nach der Weihnachtspause auf 26.386 Punkte, Chipwerte litten unter dem neuen US-Chipgesetz. Laut Berichten haben die USA Iran schriftlich direkte Gespräche angeboten, Teheran hat nicht geantwortet. In der Straße von Hormus gilt die Bedrohungsstufe als schwer. Iran will fast 13 Prozent seines Haushalts für Verteidigung ausgeben. Bitcoin pendelt um 49.000 Dollar.",
+   "date": "2026-12-28",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "Märkte",
+    "Deutschland",
+    "Tech",
+    "Energie",
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Krypto",
+    "Bitcoin"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "DAX legt am Montag 0,31 Prozent auf 26.386 Punkte zu",
+     "publisher": "ad-hoc-news.de",
+     "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-legt-am-montag-0-31-prozent-auf-26-386-punkte-zu/70704636",
+     "type": "data",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 2,
+     "title": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down",
+     "publisher": "AP via ClickOnDetroit",
+     "url": "https://www.clickondetroit.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 3,
+     "title": "Live - Iran received US request for direct talks but left it unanswered, IRGC media says",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "type": "news",
+     "date": "2026-12-27"
+    },
+    {
+     "id": 4,
+     "title": "Iran war latest: US 'sought direct talks in letter ignored by Tehran'",
+     "publisher": "The National",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/28/live-iran-war-us-letter-whatsapp-number/",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 5,
+     "title": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 6,
+     "title": "US/Israel-Iran War: 10 things UAE residents need to know today (Dec. 28, 2026)",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/usisrael-iran-war-10-things-uae-residents-need-to-know-today-dec-28-2026-1.500798058",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 7,
+     "title": "Live Updates: IDF denies strikes on Lebanon, Trump calls on Eisenkot to normalize ties with Syria",
+     "publisher": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/2026-12-28/live-updates-919546",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 8,
+     "title": "Bitcoin Price Today December 28 2026: BTC Near $48,927 as US ETFs Return on Monday",
+     "publisher": "VuFine",
+     "url": "https://vufine.com/bitcoin-price-today-december-28-2026/",
+     "type": "data",
+     "date": "2026-12-28"
+    }
+   ],
+   "words": 1285,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-27-mittag"
+  },
   {
    "id": "2026-12-27-mittag",
    "file": "2026-12-27-mittag.md",
