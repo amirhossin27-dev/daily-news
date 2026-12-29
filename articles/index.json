@@ -1,6 +1,121 @@
 {
- "generated": "2026-12-28T10:55:00+00:00",
+ "generated": "2026-12-29T10:55:00+00:00",
  "articles": [
+  {
+   "id": "2026-12-29-mittag",
+   "file": "2026-12-29-mittag.md",
+   "title": "USA greifen Kuba an, Havanna bricht Beziehungen ab, DAX mit sechstem Gewinntag in Folge",
+   "summary": "US-Kampfflugzeuge haben in der Nacht auf Montag Ziele im Hafen von Havanna angegriffen, Trump spricht von einem Präzisionsschlag gegen Drohnen. Kuba bricht die diplomatischen Beziehungen zu den USA ab, UN-Generalsekretär Guterres verurteilt den Angriff. Iran nennt die USA eine Bedrohung für den Weltfrieden. Der DAX schloss den sechsten Tag in Folge im Plus, Bitcoin fiel kurz unter 48.000 Dollar und erholte sich.",
+   "date": "2026-12-29",
+   "edition": "mittag",
+   "time": "11:55",
+   "labels": [
+    "USA",
+    "Geopolitik",
+    "Märkte",
+    "Deutschland",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Five key takeaways from Donald Trump's speech about the US strikes in Cuba",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 2,
+     "title": "Cuba warns it will respond forcefully to any further US attacks",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 3,
+     "title": "Why did Trump strike Cuba now?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now",
+     "type": "analysis",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 4,
+     "title": "Did Cuba's missiles, drones really pose a threat to the US?",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+     "type": "analysis",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 5,
+     "title": "World reacts to US military attack on Cuba",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 6,
+     "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 7,
+     "title": "DAX geht nach sechs Gewinntagen in den vorletzten Börsentag des Jahres",
+     "publisher": "Münster Aktuell",
+     "url": "https://ms-aktuell.de/welt/dax-aktuell-rekord-29-12-2026/",
+     "type": "data",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 8,
+     "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz",
+     "type": "news",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 9,
+     "title": "Live Updates: A-G files indictment against MK Tally Gotliv, Knesset approves appointment of deputy speakers",
+     "publisher": "The Jerusalem Post",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/2026-12-29/live-updates-919640",
+     "type": "news",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 10,
+     "title": "Crypto Market Today: BTC Reclaims $49K, ETF Inflows Return, ZEC Leads Gains",
+     "publisher": "The Crypto Times",
+     "url": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/",
+     "type": "data",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 11,
+     "title": "Bitcoin Slides Below $48K After US Military Strikes Cuba",
+     "publisher": "Bitcoin.com News",
+     "url": "https://news.bitcoin.com/crypto-news/bitcoin-slides-below-48k-after-us-military-strikes-cuba/",
+     "type": "news",
+     "date": "2026-12-28"
+    }
+   ],
+   "words": 1201,
+   "reading_minutes": 6,
+   "previous_id": "2026-12-28-mittag"
+  },
   {
    "id": "2026-12-28-mittag",
    "file": "2026-12-28-mittag.md",
