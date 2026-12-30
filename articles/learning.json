@@ -1,6 +1,29 @@
 {
- "generated": "2026-12-29T10:55:00+00:00",
+ "generated": "2026-12-30T10:44:05+00:00",
  "items": [
+  {
+   "id": "2026-12-30-mittag-1",
+   "article_id": "2026-12-30-mittag",
+   "title": "DAX vor achtem Gewinntag in Folge, Verbündete kritisieren Kuba-Angriff im Sicherheitsrat, US-Chipgesetz gilt ab Januar",
+   "date": "2026-12-30",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "USA",
+    "Geopolitik",
+    "Tech",
+    "KI",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Krypto",
+    "Bitcoin",
+    "Hedera"
+   ],
+   "text": "Der DAX ist ein Performance-Index: Dividenden der Unternehmen werden rechnerisch wieder angelegt und erhöhen den Indexstand. Der S&P 500 wird dagegen meist als Kursindex gezeigt, also ohne Dividenden. Wer die Jahresgewinne beider Indizes direkt nebeneinander legt, vergleicht deshalb zwei verschiedene Dinge. Fair wird der Vergleich erst mit dem DAX-Kursindex oder der „Total Return“-Variante des S&P 500."
+  },
   {
    "id": "2026-12-29-mittag-1",
    "article_id": "2026-12-29-mittag",
@@ -59,7 +82,7 @@
     "Krypto",
     "Bitcoin"
    ],
-   "text": "Der Rial hat im Krieg stark an Wert verloren. Deshalb wirken Haushaltszahlen in Rial riesig, entsprechen in Dollar aber vergleichsweise kleinen Beträgen. Für Vergleiche ist die Umrechnung in Dollar und der Anteil am Haushalt aussagekräftiger."
+   "text": "Ein Dollar entspricht sehr vielen Rial. Deshalb wirken Haushaltszahlen in Rial riesig, entsprechen in Dollar aber vergleichsweise kleinen Beträgen. Für Vergleiche ist die Umrechnung in Dollar und der Anteil am Haushalt aussagekräftiger."
   },
   {
    "id": "2026-12-27-mittag-1",
@@ -77,7 +100,7 @@
     "Bitcoin",
     "Ethereum"
    ],
-   "text": "Israel hat seit Kurzem eine neue Regierung unter Gadi Eisenkot, einem früheren Generalstabschef. Netanjahu ist damit in der Opposition. Proteste gegen Regierungen sind in Israel alltäglich, Gewalt in diesem Ausmaß gegen die Polizei ist aber selten und zeigt, wie tief das Land politisch gespalten ist."
+   "text": "Israel hat seit Kurzem eine neue Regierung unter Gadi Eisenkot, einem früheren Generalstabschef. Netanjahu ist damit in der Opposition."
   },
   {
    "id": "2026-12-27-mittag-2",

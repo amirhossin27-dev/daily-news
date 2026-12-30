@@ -1,6 +1,132 @@
 {
- "generated": "2026-12-29T10:55:00+00:00",
+ "generated": "2026-12-30T10:44:05+00:00",
  "articles": [
+  {
+   "id": "2026-12-30-mittag",
+   "file": "2026-12-30-mittag.md",
+   "title": "DAX vor achtem Gewinntag in Folge, Verbündete kritisieren Kuba-Angriff im Sicherheitsrat, US-Chipgesetz gilt ab Januar",
+   "summary": "Am letzten Xetra-Handelstag des Jahres steigt der DAX zum Auftakt auf 26.593 Punkte, für 2026 zeichnet sich ein Plus von 8,6 Prozent ab. Im UN-Sicherheitsrat stellen sich auch Frankreich und Großbritannien gegen den US-Angriff auf Kuba. Die neuen US-Exportregeln für Chips treten am 1. Januar ohne Trumps Unterschrift in Kraft. Am Golf werden weitere Tanker getroffen, Bitcoin rutscht auf rund 48.000 Dollar.",
+   "date": "2026-12-30",
+   "edition": "mittag",
+   "time": "11:43",
+   "labels": [
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "USA",
+    "Geopolitik",
+    "Tech",
+    "KI",
+    "Energie",
+    "Iran",
+    "Naher Osten",
+    "Israel",
+    "Krypto",
+    "Bitcoin",
+    "Hedera"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "ROUNDUP/Aktien Frankfurt Eröffnung: Dax steigt den achten Handelstag in Folge",
+     "publisher": "dpa-AFX via finanzen.at",
+     "url": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-eroeffnung-dax-steigt-den-achten-handelstag-in-folge-1036856026",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 2,
+     "title": "Wall Street closes lower as the Nasdaq 100 falls 0.60%",
+     "publisher": "Norviq",
+     "url": "https://www.norviq.org/brief/2026-12-29/evening",
+     "type": "data",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 3,
+     "title": "Tues., Dec. 29, 2026",
+     "publisher": "StocksandNews.com",
+     "url": "https://stocksandnews.com/market-update/2026/12/29/tues-dec-29-2026/",
+     "type": "analysis",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 4,
+     "title": "Oil Fluctuates, Gold Slips & Dollar Holds Firm Amid Geopolitical Tensions",
+     "publisher": "Plus500",
+     "url": "https://us.plus500.com/en/newsandmarketinsights/oil-fluctuates-gold-slips-dollar-holds-firm-amid-geopolitical-tensions",
+     "type": "analysis",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 5,
+     "title": "Security Council LIVE: US attack on Cuba",
+     "publisher": "UN News",
+     "url": "https://news.un.org/en/story/2026/12/1169085",
+     "type": "official",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 6,
+     "title": "UN Security Council members spar over US strike on Cuba, international law",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law",
+     "type": "news",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 7,
+     "title": "One of China's budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+     "publisher": "Fortune",
+     "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 8,
+     "title": "Iran war live: Tehran says 2 tankers ablaze, slams S Korea's Hormuz mission",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 9,
+     "title": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 10,
+     "title": "Live - Trump hails US naval blockade, Vance discusses Iran war with Israeli security chief",
+     "publisher": "Iran International",
+     "url": "https://www.iranintl.com/en/liveblog/202612267802",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 11,
+     "title": "Gaza Information Index 29 December 2026",
+     "publisher": "Next Century Foundation",
+     "url": "https://www.nextcenturyfoundation.org/gaza-information-index-29-december-2026/",
+     "type": "analysis",
+     "date": "2026-12-29"
+    },
+    {
+     "id": 12,
+     "title": "Hedera needs an hourly close above R1 at $0.04508 to trigger recovery",
+     "publisher": "The Cryptonomist via cryptonews.net",
+     "url": "https://cryptonews.net/news/analytics/33964732/",
+     "type": "analysis",
+     "date": "2026-12-30"
+    }
+   ],
+   "words": 1601,
+   "reading_minutes": 8,
+   "previous_id": "2026-12-29-mittag"
+  },
   {
    "id": "2026-12-29-mittag",
    "file": "2026-12-29-mittag.md",
@@ -112,8 +238,10 @@
      "date": "2026-12-28"
     }
    ],
-   "words": 1201,
+   "words": 1202,
    "reading_minutes": 6,
+   "updated_at": "2026-12-30T11:44:05+01:00",
+   "correction_note": "Der Hinweis auf einen getöteten indischen Seemann stützte sich nur auf eine Überschrift, nicht auf mehrere Medienberichte. Das ist jetzt klargestellt.",
    "previous_id": "2026-12-28-mittag"
   },
   {
@@ -203,8 +331,10 @@
      "date": "2026-12-28"
     }
    ],
-   "words": 1285,
+   "words": 1284,
    "reading_minutes": 6,
+   "updated_at": "2026-12-30T11:44:05+01:00",
+   "correction_note": "Eine Aussage zum Wertverlust des Rial ohne Beleg wurde ersetzt. Der Hinweis zum US-Chipgesetz gibt jetzt genau wieder, was die Quelle sagt.",
    "previous_id": "2026-12-27-mittag"
   },
   {
@@ -292,8 +422,10 @@
      "date": "2026-12-24"
     }
    ],
-   "words": 1432,
+   "words": 1391,
    "reading_minutes": 7,
+   "updated_at": "2026-12-30T11:44:05+01:00",
+   "correction_note": "Drei Aussagen ohne Beleg wurden entfernt oder präzisiert: zur Häufigkeit von Gewalt bei Protesten in Israel, zu Befürchtungen im Westen über den Atomwaffensperrvertrag und zu einer fehlenden Bestätigung aus Ankara.",
    "previous_id": "2026-12-26-mittag"
   },
   {
