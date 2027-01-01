@@ -1,6 +1,221 @@
 {
- "generated": "2026-12-31T10:43:00+00:00",
+ "generated": "2027-01-01T10:45:00+00:00",
  "articles": [
+  {
+   "id": "2027-01-01-mittag",
+   "file": "2027-01-01-mittag.md",
+   "title": "Trump sieht „nichts Unmittelbares“ gegen Iran, Öl schließt über 90 Dollar, US-Behörden warnen vor schwacher Krypto-Verschlüsselung",
+   "summary": "Trump lässt neue Angriffe auf Iran offen, Teheran lädt Nachbarstaaten ein. Brent beendet 2026 bei 90,33 Dollar, die Wall Street gibt nach. US-Behörden nennen Verschlüsselungsverfahren, die wegen KI ersetzt werden sollen. Dazu: Störungen bei Europas Banken und was sich in Deutschland seit heute ändert.",
+   "date": "2027-01-01",
+   "edition": "mittag",
+   "time": "11:45",
+   "labels": [
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Energie",
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "Europa",
+    "KI",
+    "Tech",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "Trump signals no imminent Iran strikes as Tehran says it is 'ready for war'",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 2,
+     "title": "Iran war live: 2 tankers reported hit in Hormuz; Tehran to host talks",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 3,
+     "title": "US-Iran war: 7 things UAE residents need to know today (Jan. 1, 2027)",
+     "publisher": "Gulf News",
+     "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 4,
+     "title": "Israeli Security Cabinet convenes as Trump seriously considers renewed strikes on Iran",
+     "publisher": "Israel National News",
+     "url": "https://www.israelnationalnews.com/news/440156",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 5,
+     "title": "Liveblog January 1, 2027",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-1-2027/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 6,
+     "title": "How major US stock indexes fared Thursday 12/31/2026",
+     "publisher": "Associated Press / Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 7,
+     "title": "S&P 500 drops 0.90% in final 2026 session, still closes year up 6.14%",
+     "publisher": "CEO Economy",
+     "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 8,
+     "title": "Market Review: December 31, 2026",
+     "publisher": "Investrade",
+     "url": "https://investrade.com/market-review-december-31-2026/",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 9,
+     "title": "Annual Commodities Summary: Brent Crude Ends 2026 48.45% Higher, Gold 17.15% Lower",
+     "publisher": "The Edge for Economic Consultancy",
+     "url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 10,
+     "title": "Oil Futures End 2026 Up 47% In London. What's In Store For 2027?",
+     "publisher": "Forbes",
+     "url": "https://www.forbes.com/sites/gauravsharma/2026/12/31/oil-futures-end-2026-up-47-in-london-whats-in-store-for-2027/",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 11,
+     "title": "Cryptocurrency market forecast 2027: BTC, ETH, and SOL",
+     "publisher": "UkrMedia News",
+     "url": "https://ukrmedia.news/en/economics/kryptorynok-bitkoin-1-sichnia-2027-kurs/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 12,
+     "title": "NSA names cryptographic algorithms at risk from AI advances",
+     "publisher": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 13,
+     "title": "U.S. Agencies Flag AI Threat to Cryptography Used by Ethereum Validators",
+     "publisher": "CryptoProwl / Yahoo News",
+     "url": "https://www.yahoo.com/news/politics/articles/u-agencies-flag-ai-threat-021800759.html",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 14,
+     "title": "I've Concluded 256-Bit Elliptic Curves (ECC) Are Broken. What You Should Do in the Next Six Months.",
+     "publisher": "PostQuantum.com",
+     "url": "https://postquantum.com/security-pqc/256-bit-elliptic-curves-broken/",
+     "type": "analysis",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 15,
+     "title": "European banks shut off online services as cyberattacks surge",
+     "publisher": "The Record",
+     "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 16,
+     "title": "China Eyes Warning Shot, Not Knockout, Over US Chip Export Controls",
+     "publisher": "The Storm Media",
+     "url": "https://world.storm.mg/articles/1196227",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 17,
+     "title": "What to know about how new U.S. chip export controls may affect China and the world",
+     "publisher": "Associated Press / PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world",
+     "type": "news",
+     "date": "2026-12-28"
+    },
+    {
+     "id": 18,
+     "title": "Betting on the Cuba strike: What we know",
+     "publisher": "Al Jazeera / AP",
+     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 19,
+     "title": "Cubans Celebrate New Year Against Backdrop Of Trump Warning",
+     "publisher": "AFP / Channels Television",
+     "url": "https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 20,
+     "title": "2027 bringt viele Neuerungen",
+     "publisher": "dts Nachrichtenagentur / Unternehmen heute",
+     "url": "https://unternehmen-heute.de/news.php?newsid=6721945",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 21,
+     "title": "Neujahrsansprache des Bundeskanzlers: Friedrich Merz will 2027 bei Sozialem entschlossen kürzen",
+     "publisher": "taz",
+     "url": "https://taz.de/Neujahrsansprache-des-Bundeskanzlers/!6242310/",
+     "type": "news",
+     "date": "2026-12-31"
+    },
+    {
+     "id": 22,
+     "title": "Third class action targets Anthropic over Claude's Umber Finch checks",
+     "publisher": "MLQ.ai",
+     "url": "https://mlq.ai/news/claude-users-sue-anthropic-over-hidden-umber-finch-device-checks/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 23,
+     "title": "Anthropic Class Action Lawsuit Alleges Claude Desktop Secretly Inspected Users' Computers",
+     "publisher": "Open Class Actions",
+     "url": "https://openclassactions.com/lawsuits/privacy/anthropic-claude-desktop-device-check-class-action-lawsuit.php",
+     "type": "news",
+     "date": "2026-12-31"
+    }
+   ],
+   "words": 2007,
+   "reading_minutes": 10,
+   "previous_id": "2026-12-31-mittag"
+  },
   {
    "id": "2026-12-31-mittag",
    "file": "2026-12-31-mittag.md",

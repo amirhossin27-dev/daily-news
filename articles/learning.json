@@ -1,6 +1,30 @@
 {
- "generated": "2026-12-31T10:43:00+00:00",
+ "generated": "2027-01-01T10:45:00+00:00",
  "items": [
+  {
+   "id": "2027-01-01-mittag-1",
+   "article_id": "2027-01-01-mittag",
+   "title": "Trump sieht „nichts Unmittelbares“ gegen Iran, Öl schließt über 90 Dollar, US-Behörden warnen vor schwacher Krypto-Verschlüsselung",
+   "date": "2027-01-01",
+   "labels": [
+    "Iran",
+    "USA",
+    "Naher Osten",
+    "Israel",
+    "Geopolitik",
+    "Energie",
+    "Märkte",
+    "Zinsen",
+    "Deutschland",
+    "Europa",
+    "KI",
+    "Tech",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "text": "Eine Wallet besteht aus zwei Schlüsseln. Mit dem privaten Schlüssel unterschreibst du Überweisungen, mit dem öffentlichen kann jeder die Unterschrift prüfen. Sicher ist das nur, solange niemand aus dem öffentlichen den privaten Schlüssel berechnen kann. Genau diese Rechenaufgabe steckt hinter elliptischen Kurven. Wird sie leichter, braucht das Netzwerk ein neues Verfahren, und die Nutzer müssen darauf umziehen."
+  },
   {
    "id": "2026-12-31-mittag-1",
    "article_id": "2026-12-31-mittag",
