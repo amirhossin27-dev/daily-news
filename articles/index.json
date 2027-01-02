@@ -1,6 +1,252 @@
 {
- "generated": "2027-01-01T10:45:00+00:00",
+ "generated": "2027-01-02T10:47:00+00:00",
  "articles": [
+  {
+   "id": "2027-01-02-mittag",
+   "file": "2027-01-02-mittag.md",
+   "title": "USA und Israel greifen Iran erneut massiv an, Schicksal Chameneis ungeklärt, Ölmarkt vor Preissprung",
+   "summary": "In der Nacht haben die USA und Israel eine neue große Angriffswelle gegen Iran begonnen. Ob der oberste Führer Chamenei lebt, ist unklar. Iran beschießt Israel und Ziele in den Golfstaaten. Bitcoin fällt, der Ölmarkt öffnet erst am Montag. Merz ruft das Sicherheitskabinett zusammen, Lufthansa streicht Flüge.",
+   "date": "2027-01-02",
+   "edition": "mittag",
+   "time": "11:47",
+   "labels": [
+    "Iran",
+    "USA",
+    "Israel",
+    "Naher Osten",
+    "Geopolitik",
+    "Energie",
+    "Märkte",
+    "Deutschland",
+    "Krypto",
+    "Bitcoin",
+    "Ethereum",
+    "Hedera",
+    "KI",
+    "Tech"
+   ],
+   "sources": [
+    {
+     "id": 1,
+     "title": "U.S. and Israel launch major strikes against Iran",
+     "publisher": "Axios",
+     "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 2,
+     "title": "US and Israel launch massive strikes across Iran, Trump warns Tehran against retaliation",
+     "publisher": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 3,
+     "title": "Iran live updates: US, Israel launch fresh strikes on Iran, Eisenkot says operation may be 'prolonged'",
+     "publisher": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 4,
+     "title": "US and Israel relaunch campaign against Iran and target key leaders, as unpopular war escalates anew",
+     "publisher": "Associated Press / KSAT",
+     "url": "https://www.ksat.com/news/politics/2027/01/02/us-and-israel-relaunch-campaign-against-iran-and-target-key-leaders-as-unpopular-war-escalates-anew/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 5,
+     "title": "US drops 'mother of all bombs', Iran claims hits across region",
+     "publisher": "Iran International",
+     "url": "https://iranintl.com/en/liveblog/202701023937",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 6,
+     "title": "U.S., Israel Launch New Strikes On Iran (Updated)",
+     "publisher": "TWZ",
+     "url": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 7,
+     "title": "Liveblog January 2, 2027",
+     "publisher": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/liveblog-january-2-2027/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 8,
+     "title": "Iran war live: Trump's US, Israel launch attacks on Iran; IRGC hits back",
+     "publisher": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 9,
+     "title": "International reactions to renewed Israeli-US strikes on Iran",
+     "publisher": "Al Arabiya English",
+     "url": "https://english.alarabiya.net/News/middle-east/2027/01/02/china-condemns-usisraeli-strikes-on-iran-calls-for-immediate-halt",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 10,
+     "title": "Iran-Krieg: Alles zum Konflikt mit USA und Israel im Liveblog",
+     "publisher": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 11,
+     "title": "USA und Israel greifen Iran an: Merz beruft Sicherheitskabinett ein",
+     "publisher": "t-online",
+     "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599714/usa-und-israel-greifen-iran-an-merz-beruft-sicherheitskabinett-ein.html",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 12,
+     "title": "Bundesregierung „sehr besorgt“ über neue Angriffe auf den Iran",
+     "publisher": "dts Nachrichtenagentur / Radio Osnabrück",
+     "url": "https://radioosnabrueck.de/bundesregierung-sehr-besorgt-ueber-neue-angriffe-auf-den-iran/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 13,
+     "title": "Iran-Krieg: Lufthansa setzt Flüge in Krisenregion aus",
+     "publisher": "dpa / Yahoo Nachrichten",
+     "url": "https://de.nachrichten.yahoo.com/iran-krieg-lufthansa-setzt-fl%C3%BCge-095024673.html",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 14,
+     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "publisher": "Reuters / Business Recorder",
+     "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 15,
+     "title": "Oil prices expected to surge further after latest strikes on Iran",
+     "publisher": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 16,
+     "title": "WTI Crude Futures Jump Nearly 8% in Weekend Trading After U.S.-Israeli Strikes on Iran",
+     "publisher": "Unbiased Headlines",
+     "url": "https://unbiasedheadlines.com/article/wti-crude-futures-jump-nearly-8-in-weekend-trading-after-us-israeli-strikes",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 17,
+     "title": "Spritpreisdeckel nach Tankrabatt: Was Autofahrer ab 6. Januar sparen",
+     "publisher": "New-Facts.eu",
+     "url": "https://www.new-facts.eu/deutschland-welt/wirtschaft/2027/01/01/spritpreisdeckel-tankrabatt-autofahrer-januar-2027/750758/",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 18,
+     "title": "Bitcoin price and crypto market: Iran strikes, XRP update",
+     "publisher": "CryptoTicker",
+     "url": "https://cryptoticker.io/en/crypto-market-january-2-2027/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 19,
+     "title": "Daily Market Update for Jan 02, 2027",
+     "publisher": "CoinCodex",
+     "url": "https://coincodex.com/article/97797/daily-market-update-for-january-02-2027/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 20,
+     "title": "Hedera (HBAR) Price Prediction: $0.04 holds as Binance futures lean mixed while spot momentum stays weak",
+     "publisher": "Blockchain.News",
+     "url": "https://blockchain.news/news/20270101-price-prediction-hbar-004-holds-as-binance-futures-lean",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 21,
+     "title": "Will Hakeem Jeffries win the speaker vote on Sunday? The math says yes, even with a few holdouts",
+     "publisher": "Nacionale News",
+     "url": "https://www.nacionale.com/en/articles/will-hakeem-jeffries-win-speaker-vote-sunday-how-many-votes-needed-holdouts",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 22,
+     "title": "Israeli strikes kill at least 20 in Gaza, highest daily toll under Eisenkot",
+     "publisher": "Reuters / Business Recorder",
+     "url": "https://www.brecorder.com/news/40456413/israeli-strikes-kill-at-least-20-in-gaza-highest-daily-toll-under-eisenkot",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 23,
+     "title": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy",
+     "publisher": "AFP / Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2027/01/eisenkot-keeps-military-pressure-gaza-lebanon-eye-diplomacy",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 24,
+     "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports",
+     "publisher": "The Next Web",
+     "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027",
+     "type": "news",
+     "date": "2026-12-30"
+    },
+    {
+     "id": 25,
+     "title": "Anthropic's data scandal grows as more tracking tools surface",
+     "publisher": "Axios",
+     "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+     "type": "news",
+     "date": "2027-01-01"
+    },
+    {
+     "id": 26,
+     "title": "Anthropic admits sharing Claude user data with third-party vendor without consent",
+     "publisher": "Tech Observer",
+     "url": "https://techobserver.in/news/cybersecurity/anthropic-claude-user-data-sift-privacy-331091/",
+     "type": "news",
+     "date": "2027-01-02"
+    },
+    {
+     "id": 27,
+     "title": "WOCHENVORSCHAU/4. bis 10. Januar 2027 (1. KW)",
+     "publisher": "Dow Jones News / FinanzNachrichten.de",
+     "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70491052-wochenvorschau-4-bis-10-januar-2027-1-kw-015.htm",
+     "type": "news",
+     "date": "2026-12-30"
+    }
+   ],
+   "words": 1775,
+   "reading_minutes": 9,
+   "previous_id": "2027-01-01-mittag"
+  },
   {
    "id": "2027-01-01-mittag",
    "file": "2027-01-01-mittag.md",
